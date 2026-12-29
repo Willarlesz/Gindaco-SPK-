@@ -49,6 +49,12 @@
                 <button type="button" class="btn btn-gindaco" data-bs-toggle="modal" data-bs-target="#modalTambahBahan">
                     <i class="fas fa-plus me-1"></i> Tambah Bahan
                 </button>
+                <a href="impor_penjualan.html" class="btn btn-outline-danger">
+                    <i class="fas fa-file-import me-1"></i> Impor Penjualan
+                </a>
+                <a href="bom_manager.html" class="btn btn-outline-danger">
+                    <i class="fas fa-receipt me-1"></i> Cek &amp; Edit BOM
+                </a>
                 <a href="rekomendasi.html" class="btn btn-outline-danger">
                     <i class="fas fa-clipboard-check me-1"></i> Rekomendasi SPK
                 </a>
@@ -188,6 +194,8 @@
 
     <!-- Bootstrap 5 JS Bundle -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="assets/js/supabase_client.js"></script>
     <!-- App Seed & DB Engine -->
     <script src="assets/js/seed_data.js"></script>
     <script src="assets/js/db.js"></script>
@@ -199,10 +207,17 @@
 
     document.addEventListener("DOMContentLoaded", function() {
         Components.renderNavbar('bahan');
-        Components.renderPrintHeader('print-header-container', 'Laporan Analisis Stok & Persediaan Bahan Baku', 'Monitoring Fisik Gudang & Ambang Batas Safety Stock &bull; Outlet Mall Artha Gading &bull; ' + new Date().toLocaleDateString('id-ID', { month: 'long', year: 'numeric' }));
+        Components.renderPrintHeader('print-header-container', 'Laporan Analisis Stok & Persediaan Bahan Baku', 'Monitoring Fisik Gudang & Ambang Batas Safety Stock &bull; Outlet ' + GindacoDB.getActiveBranch() + ' &bull; ' + new Date().toLocaleDateString('id-ID', { month: 'long', year: 'numeric' }));
         Components.renderPrintFooter('print-footer-container');
 
         loadBahanTable();
+
+        // Background sync dari Supabase Cloud
+        GindacoDB.loadBahanBakuAsync().then(list => {
+            if (list && list.length > 0) {
+                loadBahanTable();
+            }
+        });
 
         const searchInput = document.getElementById('searchInput');
         if (searchInput) {
@@ -291,7 +306,7 @@
         document.getElementById('rowCountText').innerText = `Menampilkan ${count} bahan baku (Filter: ${status.toUpperCase()})`;
     }
 
-    function submitTambahBahan() {
+    async function submitTambahBahan() {
         const kode = document.getElementById('tambahKode').value.trim();
         const nama = document.getElementById('tambahNama').value.trim();
         const satuan = document.getElementById('tambahSatuan').value.trim();
@@ -303,7 +318,7 @@
             return;
         }
 
-        GindacoDB.addBahanBaku({
+        await GindacoDB.addBahanBaku({
             kode_bahan: kode,
             nama_bahan: nama,
             satuan: satuan,
@@ -316,13 +331,13 @@
         if (modal) modal.hide();
         document.getElementById('formTambahBahan').reset();
 
-        alert(`Bahan "${nama}" berhasil ditambahkan!`);
+        alert(`Bahan "${nama}" berhasil ditambahkan ke Cloud Database!`);
         loadBahanTable();
     }
 
-    function deleteBahanItem(id, nama) {
+    async function deleteBahanItem(id, nama) {
         if (confirm(`Yakin ingin menghapus bahan baku "${nama}" dari sistem?`)) {
-            GindacoDB.deleteBahanBaku(id);
+            await GindacoDB.deleteBahanBaku(id);
             loadBahanTable();
         }
     }

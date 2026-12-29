@@ -108,6 +108,8 @@
         </div>
     </div>
 
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="assets/js/supabase_client.js"></script>
     <script src="assets/js/seed_data.js"></script>
     <script src="assets/js/db.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
@@ -137,7 +139,7 @@
             </div>`;
     }
 
-    function submitLogin() {
+    async function submitLogin() {
         const nik  = document.getElementById('inputNik').value.trim();
         const pass = document.getElementById('inputPassword').value;
         if (!nik)  { showAlert('Username / NIK wajib diisi.', 'danger'); return; }
@@ -145,10 +147,10 @@
 
         const btn = document.getElementById('btnSubmitLogin');
         btn.disabled = true;
-        btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Memverifikasi...';
+        btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Memverifikasi ke Cloud...';
 
-        setTimeout(() => {
-            const res = window.GindacoDB.login(nik, pass);
+        try {
+            const res = await window.GindacoDB.login(nik, pass);
             if (res.success) {
                 window.location.replace('weekly_forecast.html');
             } else {
@@ -156,7 +158,11 @@
                 btn.disabled = false;
                 btn.innerHTML = '<i class="fas fa-arrow-right-to-bracket me-2"></i>Masuk ke Sistem';
             }
-        }, 200);
+        } catch (err) {
+            showAlert('Terjadi kesalahan saat verifikasi: ' + err.message, 'danger');
+            btn.disabled = false;
+            btn.innerHTML = '<i class="fas fa-arrow-right-to-bracket me-2"></i>Masuk ke Sistem';
+        }
     }
     </script>
 </body>

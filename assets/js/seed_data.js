@@ -1,4 +1,4 @@
-/** Seed Data generated from MySQL database **/
+/** Seed Data generated from MySQL database (Sanitized & Deduplicated) **/
 window.GINDACO_SEED = {
     "bahan_baku": [
         {
@@ -520,97 +520,73 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 22.88,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 8.85,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 2.124,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 3.88,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 2.25,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.55,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 0.712,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 16.04,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 12,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10219886",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "2": [
@@ -618,113 +594,85 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 22.88,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 30.7,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 2.124,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 3.88,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 2.25,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.55,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 0.712,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 16.04,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 16,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 14.15,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10219886",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.2,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             }
         ],
         "3": [
@@ -732,129 +680,97 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 22.88,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 8.85,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 2.124,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 3.88,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 2.25,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.354,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 0.712,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 16.04,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 4,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 3.33,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 3.52,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 7.48,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 1.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10219886",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "4": [
@@ -862,97 +778,73 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 34.32,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 13.274000000000001,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 53.097,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 3.186,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 5.81,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 3.38,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.8310000000000001,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.068,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 24.06,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 18.5,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "5": [
@@ -960,113 +852,85 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 34.32,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 45.214,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 53.097,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 3.186,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 5.81,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 3.38,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.83,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.068,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 24.06,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 1.5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 21.56,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 25.5,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.30000000000000004,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             }
         ],
         "6": [
@@ -1074,129 +938,97 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 34.32,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 13.274000000000001,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 53.097,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 3.186,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 5.81,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 3.38,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.531,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.068,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 24.06,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 6,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 5.34,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 10.66,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 5.12,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 10.88,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "7": [
@@ -1204,97 +1036,73 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 17.699,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 70.796,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 4.248,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 7.75,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 4.5,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.108,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.264,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 32.08,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181051",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "8": [
@@ -1302,113 +1110,85 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 59.71,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 70.796,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 7.08,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 7.75,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 4.5,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.108,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.424,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 32.08,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181051",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             }
         ],
         "9": [
@@ -1416,129 +1196,97 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 17.67,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 70.796,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 4.248,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 7.75,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 4.5,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.708,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.424,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 32.08,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 14.28,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181051",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "10": [
@@ -1546,97 +1294,73 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 91.52,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 6,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "11": [
@@ -1644,113 +1368,85 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 91.52,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 119.448,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 55.952,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 63,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             }
         ],
         "12": [
@@ -1758,129 +1454,97 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 91.52,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.415,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 13,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 12.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 25.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 13.44,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 28.56,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "13": [
@@ -1888,121 +1552,91 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 91.52,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.408,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.816,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             }
         ],
         "14": [
@@ -2010,137 +1644,103 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 91.52,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 14.159,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.816,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 31,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 14.28,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "15": [
@@ -2148,321 +1748,133 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 91.52,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.408,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 14.159,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.816,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 42.27,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187064",
                 "qty_dibutuhkan": 2624,
                 "nama_bahan": "GDC TAKE AWAY S",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10187064",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "GDC TAKE AWAY S",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10187065",
                 "qty_dibutuhkan": 1144,
                 "nama_bahan": "GDC TAKE AWAY L",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 800
-            },
-            {
-                "kode_bahan": "10187065",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "GDC TAKE AWAY L",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 800
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 41,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10238922",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "CUP W\/LID 2 OZ",
-                "satuan": "ea",
-                "stok_aktual": 164,
-                "safety_stock": 300
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 41,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10238922",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "CUP W\/LID 2 OZ",
-                "satuan": "ea",
-                "stok_aktual": 164,
-                "safety_stock": 300
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 41,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10238922",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "CUP W\/LID 2 OZ",
-                "satuan": "ea",
-                "stok_aktual": 164,
-                "safety_stock": 300
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 4,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10238922",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "CUP W\/LID 2 OZ",
-                "satuan": "ea",
-                "stok_aktual": 164,
-                "safety_stock": 300
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 42.02,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 7.98,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10238922",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "CUP W\/LID 2 OZ",
-                "satuan": "ea",
-                "stok_aktual": 164,
-                "safety_stock": 300
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 14,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10238922",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "CUP W\/LID 2 OZ",
-                "satuan": "ea",
-                "stok_aktual": 164,
-                "safety_stock": 300
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 8.32,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 17.68,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10238922",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "CUP W\/LID 2 OZ",
-                "satuan": "ea",
-                "stok_aktual": 164,
-                "safety_stock": 300
+                "satuan": "ea"
             }
         ],
         "16": [
@@ -2470,97 +1882,73 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 8.85,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 2.124,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.55,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 3.88,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 2.25,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 0.712,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 16.04,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 12,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10219886",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "17": [
@@ -2568,97 +1956,73 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 13.274000000000001,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 3.186,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.8310000000000001,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 53.097,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 36,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 5.81,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 3.38,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.068,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 24.06,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 18.5,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "18": [
@@ -2666,97 +2030,73 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 17.699,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 4.248,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.108,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 70.796,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 7.75,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 4.5,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.424,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 32.08,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181051",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "19": [
@@ -2764,97 +2104,73 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 96,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 6,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "20": [
@@ -2862,113 +2178,85 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 30.7,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 2.124,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.55,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 3.88,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 2.25,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 0.712,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 16.04,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 16,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 14.15,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.2,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10219886",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "21": [
@@ -2976,113 +2264,85 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 45.214,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 3.186,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.83,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 53.097,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 36,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 5.81,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 3.38,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.068,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 24.06,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 25.5,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 1.5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 21.56,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.30000000000000004,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "22": [
@@ -3090,113 +2350,85 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 59.71,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 4.248,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.108,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 70.796,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 7.75,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 4.5,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.424,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 32.08,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181051",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "23": [
@@ -3204,113 +2436,85 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 119.448,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 96,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 63,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 55.952,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "24": [
@@ -3318,129 +2522,97 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 8.85,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 2.124,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.354,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 3.88,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 2.25,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 0.712,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 16.04,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 4,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 3.33,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 3.52,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 7.48,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 1.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10219886",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "25": [
@@ -3448,129 +2620,97 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 13.274000000000001,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 3.186,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.531,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 53.097,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 36,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 5.81,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 3.38,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.068,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 24.06,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 6,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 5.34,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 10.66,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 5.12,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 10.88,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "26": [
@@ -3578,129 +2718,97 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 17.67,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 4.248,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.708,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 70.796,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 7.75,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 4.5,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.424,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 32.08,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 14.28,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181051",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "27": [
@@ -3708,129 +2816,97 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.415,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 96,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 13,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 12.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 25.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 13.44,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 28.56,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "28": [
@@ -3838,121 +2914,91 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.408,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.816,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 96,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "29": [
@@ -3960,137 +3006,103 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.816,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 96,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 31,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 14.28,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "30": [
@@ -4098,153 +3110,115 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.408,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.816,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 96,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 42.27,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "31": [
@@ -4252,105 +3226,79 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 6,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "32": [
@@ -4358,121 +3306,91 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 119.448,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 63,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 55.952,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "33": [
@@ -4480,137 +3398,103 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.415,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 13,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 12.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 25.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 13.44,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 28.56,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "34": [
@@ -4618,129 +3502,97 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.408,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.816,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "35": [
@@ -4748,145 +3600,109 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.816,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 31,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 14.28,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "36": [
@@ -4894,185 +3710,139 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.408,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.816,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 42.27,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10335626",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "MATCHA POWDER IT C2 500 GR",
-                "satuan": "g",
-                "stok_aktual": 796,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187967",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LID CUP GINDACO 16 OZ",
-                "satuan": "ea",
-                "stok_aktual": 5353,
-                "safety_stock": 50
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10187966",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PET CUP GINDACO 16\/18 OZ",
-                "satuan": "ea",
-                "stok_aktual": 27,
-                "safety_stock": 50
+                "satuan": "ea"
             }
         ],
         "37": [
@@ -5080,73 +3850,37 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10335626",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "MATCHA POWDER IT C2 500 GR",
-                "satuan": "g",
-                "stok_aktual": 796,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "W000020",
                 "qty_dibutuhkan": 0.5,
                 "nama_bahan": "FRUCTOSE LIQUID",
-                "satuan": "oz",
-                "stok_aktual": 5375,
-                "safety_stock": 79
+                "satuan": "oz"
             },
             {
                 "kode_bahan": "W000037",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "CT LEMON JUICE",
-                "satuan": "oz",
-                "stok_aktual": 5131,
-                "safety_stock": 33
+                "satuan": "oz"
             },
             {
                 "kode_bahan": "10187967",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LID CUP GINDACO 16 OZ",
-                "satuan": "ea",
-                "stok_aktual": 5353,
-                "safety_stock": 50
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10187966",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PET CUP GINDACO 16\/18 OZ",
-                "satuan": "ea",
-                "stok_aktual": 27,
-                "safety_stock": 50
-            },
-            {
-                "kode_bahan": "10335626",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "MATCHA POWDER IT C2 500 GR",
-                "satuan": "g",
-                "stok_aktual": 796,
-                "safety_stock": 1000
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "W000030",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "HONEY",
-                "satuan": "oz",
-                "stok_aktual": 5248,
-                "safety_stock": 79
-            },
-            {
-                "kode_bahan": "10187967",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "LID CUP GINDACO 16 OZ",
-                "satuan": "ea",
-                "stok_aktual": 5353,
-                "safety_stock": 50
-            },
-            {
-                "kode_bahan": "10187966",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PET CUP GINDACO 16\/18 OZ",
-                "satuan": "ea",
-                "stok_aktual": 27,
-                "safety_stock": 50
+                "satuan": "oz"
             }
         ],
         "38": [
@@ -5154,41 +3888,31 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10335626",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "MATCHA POWDER IT C2 500 GR",
-                "satuan": "g",
-                "stok_aktual": 796,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "W000019",
                 "qty_dibutuhkan": 150,
                 "nama_bahan": "FRESH MILK",
-                "satuan": "ml",
-                "stok_aktual": 2824,
-                "safety_stock": 1000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "W000020",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "FRUCTOSE LIQUID",
-                "satuan": "oz",
-                "stok_aktual": 5375,
-                "safety_stock": 79
+                "satuan": "oz"
             },
             {
                 "kode_bahan": "10187967",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LID CUP GINDACO 16 OZ",
-                "satuan": "ea",
-                "stok_aktual": 5353,
-                "safety_stock": 50
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10187966",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PET CUP GINDACO 16\/18 OZ",
-                "satuan": "ea",
-                "stok_aktual": 27,
-                "safety_stock": 50
+                "satuan": "ea"
             }
         ],
         "39": [
@@ -5196,2385 +3920,31 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10335626",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "MATCHA POWDER IT C2 500 GR",
-                "satuan": "g",
-                "stok_aktual": 796,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "W000019",
                 "qty_dibutuhkan": 150,
                 "nama_bahan": "FRESH MILK",
-                "satuan": "ml",
-                "stok_aktual": 2824,
-                "safety_stock": 1000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "W000020",
-                "qty_dibutuhkan": 0.30000000000000004,
+                "qty_dibutuhkan": 1,
                 "nama_bahan": "FRUCTOSE LIQUID",
-                "satuan": "oz",
-                "stok_aktual": 5375,
-                "safety_stock": 79
+                "satuan": "oz"
             },
             {
                 "kode_bahan": "10187967",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LID CUP GINDACO 16 OZ",
-                "satuan": "ea",
-                "stok_aktual": 5353,
-                "safety_stock": 50
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10187966",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PET CUP GINDACO 16\/18 OZ",
-                "satuan": "ea",
-                "stok_aktual": 27,
-                "safety_stock": 50
-            },
-            {
-                "kode_bahan": "W000030",
-                "qty_dibutuhkan": 1.2,
-                "nama_bahan": "HONEY",
-                "satuan": "oz",
-                "stok_aktual": 5248,
-                "safety_stock": 79
-            },
-            {
-                "kode_bahan": "W000037",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "CT LEMON JUICE",
-                "satuan": "oz",
-                "stok_aktual": 5131,
-                "safety_stock": 33
-            },
-            {
-                "kode_bahan": "10187967",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "LID CUP GINDACO 16 OZ",
-                "satuan": "ea",
-                "stok_aktual": 5353,
-                "safety_stock": 50
-            },
-            {
-                "kode_bahan": "10187966",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PET CUP GINDACO 16\/18 OZ",
-                "satuan": "ea",
-                "stok_aktual": 27,
-                "safety_stock": 50
-            },
-            {
-                "kode_bahan": "10420731",
-                "qty_dibutuhkan": 373,
-                "nama_bahan": "SPUNBOND GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 9005,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10420731",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "SPUNBOND GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 9005,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10432429",
-                "qty_dibutuhkan": 83.333,
-                "nama_bahan": "TAMAGOYAKI",
-                "satuan": "g",
-                "stok_aktual": 5937.334000000001,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 8,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 8,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10432429",
-                "qty_dibutuhkan": 83.333,
-                "nama_bahan": "TAMAGOYAKI",
-                "satuan": "g",
-                "stok_aktual": 5937.334000000001,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 4,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 3.52,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 7.48,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 1.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 16.67,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 1.2,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 4.2,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175859",
-                "qty_dibutuhkan": 260,
-                "nama_bahan": "CABBAGE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 62.5,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 14.286,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 28,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 17,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10515062",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "MIKA BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10515063",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "LID BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 16.67,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 1.2,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 4.2,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175859",
-                "qty_dibutuhkan": 260,
-                "nama_bahan": "CABBAGE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 104.51,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 14.286,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 28,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 30,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10515062",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "MIKA BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10515063",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "LID BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 16.67,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 1.2,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 4.2,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175859",
-                "qty_dibutuhkan": 260,
-                "nama_bahan": "CABBAGE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 62.5,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 14.286,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 8.34,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 16.66,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 8.32,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 17.68,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 3.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10515062",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "MIKA BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10515063",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "LID BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175859",
-                "qty_dibutuhkan": 120,
-                "nama_bahan": "CABBAGE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 62.5,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10515062",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "MIKA BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10515063",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "LID BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10502591",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "AIR MINUM KEMASAN 600 ML",
-                "satuan": "ea",
-                "stok_aktual": 2,
-                "safety_stock": 40
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 22.8,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.2,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.88,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.2,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 17.797,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 34.2,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 12.3,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 49.18,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.81,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 19.928,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 19.285,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.6,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 16.39,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 65.57,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 28.401,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 35.595,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 91.2,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 56.801,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 71.189,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 91.2,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.615,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 28.401,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 35.595,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 91.2,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 77.408,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.615,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 56.391,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 35.595,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 91.2,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 77.408,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 5.381,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.615,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 56.391,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 35.595,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 91.2,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.415,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 42.681,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 6.72,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 32.41,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 96,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.615,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 28.401,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 35.595,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 96,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 77.408,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.615,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 56.391,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 35.595,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 96,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.415,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 42.681,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 6.72,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 32.41,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.6,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.615,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 28.401,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 35.595,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.6,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 77.408,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.615,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 56.391,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 35.595,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.6,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.415,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 42.681,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 6.72,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 32.41,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 16.667,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 1.2,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 4.2,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175859",
-                "qty_dibutuhkan": 260,
-                "nama_bahan": "CABBAGE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 62.5,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 24.053,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 31.592,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10515062",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "MIKA BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10515063",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "LID BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 14.286,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.6,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 55.29,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.615,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 35.83,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 17.797,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 3.33,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 3.52,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 1.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10187065",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "GDC TAKE AWAY L",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 800
-            },
-            {
-                "kode_bahan": "10187064",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "GDC TAKE AWAY S",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "ea"
             }
         ],
         "40": [
@@ -7582,89 +3952,67 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 20.8,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 8.85,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 2.124,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 3.88,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 2.25,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.354,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 16.415,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 4.286,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.05,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10219886",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "41": [
@@ -7672,89 +4020,67 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 31.2,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 13.274000000000001,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 53.097,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 3.186,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 5.81,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 3.38,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.531,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 24.81,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 8.571,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.05,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "42": [
@@ -7762,1001 +4088,133 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 17.6,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 70.796,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 4.248,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 7.75,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 4.5,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.708,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 33.205,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 12.857,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.1,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181051",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.6,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 2.216,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 67.944,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 12.857,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.1,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 2.216,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 67.944,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 12.857,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.1,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.6,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 2.216,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 67.944,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 12.857,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.1,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 2.216,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 67.944,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 12.857,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 27.99,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 32,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.1,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.6,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 2.216,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 67.944,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 12.857,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.28,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 2.216,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 67.944,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 12.857,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.28,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 6.72,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 22.8,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 20.8,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 55.29,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 131.15,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.615,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.535,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 21.63,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 4.286,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.05,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 3.33,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 3.52,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 1.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "43": [
@@ -8764,33 +4222,25 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 450,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582040",
                 "qty_dibutuhkan": 79.5,
                 "nama_bahan": "CHOCOLATE FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582041",
                 "qty_dibutuhkan": 79.5,
                 "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "44": [
@@ -8798,33 +4248,25 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 450,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582040",
                 "qty_dibutuhkan": 79.5,
                 "nama_bahan": "CHOCOLATE FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 21,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "45": [
@@ -8832,33 +4274,25 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 450,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582041",
                 "qty_dibutuhkan": 79.5,
                 "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 21,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "46": [
@@ -8866,1385 +4300,31 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 450,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10582041",
-                "qty_dibutuhkan": 53,
-                "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 14,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582040",
                 "qty_dibutuhkan": 53,
                 "nama_bahan": "CHOCOLATE FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
+            },
+            {
+                "kode_bahan": "10582041",
+                "qty_dibutuhkan": 53,
+                "nama_bahan": "SONTON VLA MILK FILLING",
+                "satuan": "g"
+            },
+            {
+                "kode_bahan": "10184384",
+                "qty_dibutuhkan": 14,
+                "nama_bahan": "CHEESE CHEDDAR",
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 20.8,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.88,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 4,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 3.33,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 3.52,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 7.48,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 1.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 31.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 13.274000000000001,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.81,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 6,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 5.34,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 10.66,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 5.12,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 10.88,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 17.6,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 14.28,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 6.72,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 20.8,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.88,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.55,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 12,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 31.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 13.274000000000001,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.81,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.8310000000000001,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 18.5,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 17.6,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.108,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 20.8,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 30.7,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.88,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.15,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 31.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 45.214,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.81,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 25.5,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 1.5,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 21.56,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.30000000000000004,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 59.71,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 32,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 27.99,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 83.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.4,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.59,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.85,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 13,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 12.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 25.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 13.44,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 28.56,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 83.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.4,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.59,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 2.22,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.85,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 6,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 83.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 119.45,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.59,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.85,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 63,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 55.95,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "47": [
@@ -10252,105 +4332,79 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.22,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 6,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "48": [
@@ -10358,121 +4412,91 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 119.45,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.416,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 63,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 55.95,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "49": [
@@ -10480,137 +4504,103 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.416,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 13,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 12.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 25.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 13.44,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 28.56,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "50": [
@@ -10618,105 +4608,79 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.22,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 6,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "51": [
@@ -10724,121 +4688,91 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 119.45,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.416,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 63,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 55.95,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "52": [
@@ -10846,569 +4780,121 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.416,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 13,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 12.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 25.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 13.44,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 28.56,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.76,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 77.51,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.59,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.816,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.85,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 27.99,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.76,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.4,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.59,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.85,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 31,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 5,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 14.28,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 6.72,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.76,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 77.51,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.59,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.816,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.85,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 32,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 42.27,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 6.72,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "g"
             }
         ],
         "53": [
@@ -11416,129 +4902,97 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.51,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.816,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "54": [
@@ -11546,145 +5000,109 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.416,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 31,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 14.28,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "55": [
@@ -11692,161 +5110,121 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.51,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.416,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 34.71,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 14.28,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "56": [
@@ -11854,121 +5232,91 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 83.2,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.51,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.816,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "57": [
@@ -11976,137 +5324,103 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 83.2,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.4,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.416,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 31,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 14.28,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "58": [
@@ -12114,153 +5428,115 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 83.2,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.51,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.416,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.85,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 34.71,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 14.28,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "61": [
@@ -12268,81 +5544,61 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 10,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 55,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 125,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175859",
                 "qty_dibutuhkan": 140,
                 "nama_bahan": "CABBAGE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 67,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.2,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10515062",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "MIKA BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10515063",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LID BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
+                "satuan": "ea"
             }
         ],
         "62": [
@@ -12350,105 +5606,79 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 10,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 55,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 167.01,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175859",
                 "qty_dibutuhkan": 140,
                 "nama_bahan": "CABBAGE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 47,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 28,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 30,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10515062",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "MIKA BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10515063",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LID BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
+                "satuan": "ea"
             }
         ],
         "63": [
@@ -12456,25 +5686,19 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10187967",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LID CUP GINDACO 16 OZ",
-                "satuan": "ea",
-                "stok_aktual": 5353,
-                "safety_stock": 50
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10187966",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PET CUP GINDACO 16\/18 OZ",
-                "satuan": "ea",
-                "stok_aktual": 27,
-                "safety_stock": 50
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "W000020",
                 "qty_dibutuhkan": 0.6000000000000001,
                 "nama_bahan": "FRUCTOSE LIQUID",
-                "satuan": "oz",
-                "stok_aktual": 5375,
-                "safety_stock": 79
+                "satuan": "oz"
             }
         ],
         "64": [
@@ -12482,25 +5706,19 @@ window.GINDACO_SEED = {
                 "kode_bahan": "W000020",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "FRUCTOSE LIQUID",
-                "satuan": "oz",
-                "stok_aktual": 5375,
-                "safety_stock": 79
+                "satuan": "oz"
             },
             {
                 "kode_bahan": "10187966",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PET CUP GINDACO 16\/18 OZ",
-                "satuan": "ea",
-                "stok_aktual": 27,
-                "safety_stock": 50
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10187967",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LID CUP GINDACO 16 OZ",
-                "satuan": "ea",
-                "stok_aktual": 5353,
-                "safety_stock": 50
+                "satuan": "ea"
             }
         ],
         "65": [
@@ -12508,57 +5726,43 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 71.5,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 15,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 12,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10600250",
                 "qty_dibutuhkan": 0.5,
                 "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 10,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10602491",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LINER GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 150,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "66": [
@@ -12566,49 +5770,37 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 15,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 12,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10600250",
                 "qty_dibutuhkan": 0.5,
                 "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 10,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10602491",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LINER GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 150,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "67": [
@@ -12616,57 +5808,43 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 35.75,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 35,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 12,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10600250",
                 "qty_dibutuhkan": 0.5,
                 "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 10,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10602491",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LINER GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 150,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "68": [
@@ -12674,49 +5852,37 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 35,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 12,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10600250",
                 "qty_dibutuhkan": 0.5,
                 "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 10,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10602491",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LINER GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 150,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "69": [
@@ -12724,57 +5890,43 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 19,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 19.98,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 92.44,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.30000000000000004,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.1,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10602491",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LINER GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 150,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "70": [
@@ -12782,65 +5934,49 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 19,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 19.98,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 46.22,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.2,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.1,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 10,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10602491",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LINER GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 150,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "71": [
@@ -12848,81 +5984,61 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 35.75,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 19,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 19.98,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 46.22,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.2,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.1,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 10,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10602491",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LINER GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 150,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10219886",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "75": [
@@ -12930,417 +6046,139 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 34.2,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 58.488,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 106.194,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 11.62,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 6.76,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.362,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.136,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 48.12,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 18.5,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 4,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 31.2,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 25.5,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 21.56,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.30000000000000004,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187064",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "GDC TAKE AWAY S",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 27,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 36,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 72,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 9.522,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 14.283,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 19.044,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 38.088,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10600250",
                 "qty_dibutuhkan": 0.5,
                 "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10607282",
                 "qty_dibutuhkan": 12.381,
                 "nama_bahan": "CHEESE SLICE PROCESS WHITE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10607282",
-                "qty_dibutuhkan": 18.571,
-                "nama_bahan": "CHEESE SLICE PROCESS WHITE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10607282",
-                "qty_dibutuhkan": 24.761,
-                "nama_bahan": "CHEESE SLICE PROCESS WHITE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10607282",
-                "qty_dibutuhkan": 49.524,
-                "nama_bahan": "CHEESE SLICE PROCESS WHITE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 20,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 2.124,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.88,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.415,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 3.33,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 3.174,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "g"
             }
         ],
         "76": [
@@ -13348,113 +6186,85 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 30,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 13.274000000000001,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 53.097,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 3.186,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 5.81,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 3.38,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.531,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.068,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 24.81,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 15,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 5.34,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 10.66,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 4.761,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "77": [
@@ -13462,113 +6272,85 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 40,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 17.6,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 70.796,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 4.248,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 7.75,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 4.5,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.708,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 1.424,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 33.205,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 20,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 6.348,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181051",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "78": [
@@ -13576,553 +6358,127 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 80,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 32.79,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.416,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 66.41,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 40,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 13.34,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 26.66,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 12.696,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 40,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 2.216,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 67.944,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 20,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 6.348,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.1,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 40,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 2.216,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 67.944,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 20,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 6.348,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.1,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 40,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 32.79,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 2.216,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 67.944,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 20,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 6.348,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.1,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "g"
             }
         ],
         "79": [
@@ -14130,145 +6486,109 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 40,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.408,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 67.944,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 6.348,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 47.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.1,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "80": [
@@ -14276,145 +6596,109 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 40,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.408,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 67.944,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 6.348,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 47.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.1,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "81": [
@@ -14422,145 +6706,109 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 40,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 77.408,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 67.944,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 6.348,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 47.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.1,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "82": [
@@ -14568,145 +6816,109 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 40,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 32.79,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 67.944,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 6.348,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 13.34,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 26.66,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 34.28,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "83": [
@@ -14714,145 +6926,109 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 40,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 32.79,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 67.944,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 6.348,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 13.34,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 26.66,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 34.28,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "84": [
@@ -14860,145 +7036,109 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 40,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 32.79,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 67.944,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 6.348,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 13.34,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 26.66,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 34.28,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "85": [
@@ -15006,177 +7146,133 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 20,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 22.88,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 54.64,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.593,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15.5,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 2.216,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.848,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 67.944,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 31.63,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.66,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.34,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 3.174,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 16,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 16,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.2,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 3.52,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 1.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "86": [
@@ -15184,105 +7280,79 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 16.667,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 4.2,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175859",
                 "qty_dibutuhkan": 260,
                 "nama_bahan": "CABBAGE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 62.5,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 10,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 15,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10475869",
                 "qty_dibutuhkan": 6.348,
                 "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10515062",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "MIKA BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10515063",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LID BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
+                "satuan": "ea"
             }
         ],
         "87": [
@@ -15290,41 +7360,31 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 75,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 1.665,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 3.335,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             }
         ],
         "88": [
@@ -15332,3921 +7392,37 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 75,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 1.665,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 3.335,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
-                "kode_bahan": "10420731",
+                "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
-                "nama_bahan": "SPUNBOND GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 9005,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10420731",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "SPUNBOND GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 9005,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10420731",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "SPUNBOND GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 9005,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 4,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 3.33,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 3.52,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 7.48,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 1.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 6,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 5.34,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 10.66,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 5.12,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 10.88,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 6.72,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.28,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 14,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 13.34,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 26.66,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 13.44,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 28.56,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 12,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.15,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 18.5,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.25,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.5,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 6,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 21.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.15,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 25.5,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 1.5,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 31.94,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 21.56,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.30000000000000004,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 32,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 42.011,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 27.99,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 63,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 84.05,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 55.952,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 42.011,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.25,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 5,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 32,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 27.99,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 31,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.25,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 6.72,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.28,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 32,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 42.011,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 42.27,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 6.72,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 22.88,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 34.32,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 13.274000000000001,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.625,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.76,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 17.699,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.264,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 36,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 13.274000000000001,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.625,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 17.699,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.264,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 20.8,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 31.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 13.274000000000001,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.625,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 17.699,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.264,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 20,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 30,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 13.274000000000001,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.625,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 40,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 17.699,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.264,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 22.88,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 20,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 34.32,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 30,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 13.274000000000001,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.625,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.76,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 40,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 17.699,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.264,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 12,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 20,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 18,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 30,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 13.274000000000001,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.625,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 40,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 17.699,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.264,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 20.8,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 20,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 31.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 30,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 13.274000000000001,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.625,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 40,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 17.699,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.264,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.76,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 80,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 80,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.76,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 80,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 91.52,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 96,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 83.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 80,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.76,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.76,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.76,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 40,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 40,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 40,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 80,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 91.52,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 80,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 83.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 80,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 14.4,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 16.84,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 1.8,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 6,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 21.6,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 25.26,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 2.7,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.30000000000000004,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.30000000000000004,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 28.8,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 33.68,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 3.6,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.6000000000000001,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.6000000000000001,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 57.6,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 67.36,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 7.2,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 30,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "nama_bahan": "PARTY BOX TAIYAKI",
+                "satuan": "ea"
             }
         ],
         "89": [
@@ -19254,65 +7430,49 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 36,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.85,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10445829",
                 "qty_dibutuhkan": 28.8,
                 "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 33.68,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10298888",
                 "qty_dibutuhkan": 3.6,
                 "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "90": [
@@ -19320,409 +7480,133 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 42.011,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 61.67,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 1.2,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10445829",
                 "qty_dibutuhkan": 28,
                 "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10298888",
                 "qty_dibutuhkan": 3.6,
                 "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 13,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.6000000000000001,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 19,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 47.96,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 28.8,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 3.6,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.6000000000000001,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.6000000000000001,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 14.4,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 30.99,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 1.8,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 22,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 21.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 3.33,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 3.52,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 1.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 16.67,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 1.2,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 4.2,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175859",
                 "qty_dibutuhkan": 260,
                 "nama_bahan": "CABBAGE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 62.5,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 10,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 28.8,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 38.68,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 3.6,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 13,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.6000000000000001,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.6000000000000001,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10515062",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "MIKA BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10515063",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LID BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
+                "satuan": "ea"
             }
         ],
         "91": [
@@ -19730,33 +7614,25 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 75,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10445829",
                 "qty_dibutuhkan": 19.2,
                 "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 9.12,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10298888",
                 "qty_dibutuhkan": 2.4,
                 "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
+                "satuan": "g"
             }
         ],
         "92": [
@@ -19764,49 +7640,37 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 450,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10445829",
                 "qty_dibutuhkan": 57.6,
                 "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.36,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10298888",
                 "qty_dibutuhkan": 7.2,
                 "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582040",
                 "qty_dibutuhkan": 79.5,
                 "nama_bahan": "CHOCOLATE FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "93": [
@@ -19814,49 +7678,37 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 450,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10445829",
                 "qty_dibutuhkan": 57.6,
                 "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.36,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10298888",
                 "qty_dibutuhkan": 7.2,
                 "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 21,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "94": [
@@ -19864,49 +7716,37 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 450,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10445829",
                 "qty_dibutuhkan": 57.6,
                 "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.36,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10298888",
                 "qty_dibutuhkan": 7.2,
                 "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582041",
                 "qty_dibutuhkan": 79.5,
                 "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "95": [
@@ -19914,417 +7754,97 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 450,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582041",
                 "qty_dibutuhkan": 26.5,
                 "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582040",
                 "qty_dibutuhkan": 26.5,
                 "nama_bahan": "CHOCOLATE FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10445829",
                 "qty_dibutuhkan": 57.6,
                 "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.36,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10298888",
                 "qty_dibutuhkan": 7.2,
                 "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 34.286,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 12,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 1.714,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 8.85,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 2.124,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 3.75,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 2.25,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.354,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 0.712,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 16.04,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 51.429,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 18,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 2.571,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 13.274000000000001,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.63,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 68.571,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 3.429,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 17.699,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.264,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 6.857,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 137.143,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
+                "satuan": "ml"
             }
         ],
         "96": [
@@ -20332,97 +7852,73 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10445829",
                 "qty_dibutuhkan": 68.571,
                 "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10298888",
                 "qty_dibutuhkan": 3.429,
                 "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.416,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.528,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
+                "satuan": "g"
             }
         ],
         "97": [
@@ -20430,553 +7926,127 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10445829",
                 "qty_dibutuhkan": 68.571,
                 "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10298888",
                 "qty_dibutuhkan": 3.429,
                 "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 35.398,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 141.59,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 8.496,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 15,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 9,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 1.416,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 2.528,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 64.16,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 3.429,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.59,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.528,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 68.571,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 34.286,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 12,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 1.714,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 22.88,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 15,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 25.714,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 19,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10298888",
-                "qty_dibutuhkan": 1.286,
-                "nama_bahan": "SAMBAL BELIBIS 5KG (GRAMASI)",
-                "satuan": "g",
-                "stok_aktual": 9847,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.1,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.1,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10602491",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LINER GINDACO",
-                "satuan": "ea",
-                "stok_aktual": 150,
-                "safety_stock": 100
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10450834",
                 "qty_dibutuhkan": 18.462,
                 "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 5.538,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10637707",
                 "qty_dibutuhkan": 10.667,
                 "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.1,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10600250",
                 "qty_dibutuhkan": 0.5,
                 "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10450834",
-                "qty_dibutuhkan": 27.692,
-                "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 8.308,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.15,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10450834",
-                "qty_dibutuhkan": 36.923,
-                "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 11.077,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 21.333,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10450834",
-                "qty_dibutuhkan": 73.846,
-                "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 22.154,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 42.667,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "98": [
@@ -20984,65 +8054,49 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 36,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.30000000000000004,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10450834",
                 "qty_dibutuhkan": 36.923,
                 "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 11.077,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10637707",
                 "qty_dibutuhkan": 21.333,
                 "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10600250",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "99": [
@@ -21050,81 +8104,61 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 42.011,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 39.067,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.2,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10450834",
                 "qty_dibutuhkan": 36.923,
                 "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10637707",
                 "qty_dibutuhkan": 21.333,
                 "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.2,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10600250",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "100": [
@@ -21132,2065 +8166,181 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 19,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 25.357,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10450834",
                 "qty_dibutuhkan": 36.923,
                 "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10637707",
                 "qty_dibutuhkan": 21.333,
                 "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.2,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10600250",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 16.67,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 1.2,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 4.2,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10175859",
                 "qty_dibutuhkan": 260,
                 "nama_bahan": "CABBAGE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 62.5,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 10,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10450834",
-                "qty_dibutuhkan": 38.462,
-                "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 11.538,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 21.333,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.6000000000000001,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10515062",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "MIKA BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10515063",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "LID BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10450834",
-                "qty_dibutuhkan": 27.692,
-                "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 8.308,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.15,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10450834",
-                "qty_dibutuhkan": 36.923,
-                "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 11.077,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 21.333,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10450834",
-                "qty_dibutuhkan": 73.846,
-                "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 22.154,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 42.667,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 36,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.30000000000000004,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10450834",
-                "qty_dibutuhkan": 36.923,
-                "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 11.077,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 21.333,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 42.011,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 39.067,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 1.2,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10450834",
-                "qty_dibutuhkan": 36.923,
-                "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 21.333,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 19,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184382",
-                "qty_dibutuhkan": 6.72,
-                "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 25.357,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10450834",
-                "qty_dibutuhkan": 36.923,
-                "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 21.333,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 8.85,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.124,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.75,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.25,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.354,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 0.712,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 13.274000000000001,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 53.097,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.186,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.63,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.38,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.531,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 17.699,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 70.796,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.248,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.5,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.5,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.708,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.264,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 45.76,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10280776",
                 "qty_dibutuhkan": 56,
                 "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 41.6,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10444086",
                 "qty_dibutuhkan": 40,
                 "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 35.398,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 141.593,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 8.496,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.416,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10450834",
-                "qty_dibutuhkan": 18.462,
-                "nama_bahan": "CTCB TOKPOKKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 8243.845999999998,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 5.538,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 10.667,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.1,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10600250",
-                "qty_dibutuhkan": 0.5,
-                "nama_bahan": "KIZAMI NORI",
-                "satuan": "g",
-                "stok_aktual": 7035.4,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 10.1,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 2.424,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.404,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 3.752,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 2.252,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.712,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 16.04,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 15.15,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 3.636,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.606,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 5.628,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3.378,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.068,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 24.06,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 20.2,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.848,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.808,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.504,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.504,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 40.4,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 9.696,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 1.616,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 15.008,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 9.008,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 2.848,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 64.16,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 20.2,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.848,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.808,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.504,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.504,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 45.76,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 20.2,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.848,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.76,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.48,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 20.2,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.848,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.808,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.504,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.504,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10280776",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "SAUSAGE BOCKWURST",
-                "satuan": "g",
-                "stok_aktual": 9770,
-                "safety_stock": 4000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 20.2,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.848,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.76,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.48,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 20.2,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.848,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.808,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.504,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.504,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 41.6,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 20.208,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.848,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.76,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.48,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 20.2,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.848,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.808,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.504,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.504,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10444086",
-                "qty_dibutuhkan": 40,
-                "nama_bahan": "MOZARELLA BLOCK",
-                "satuan": "g",
-                "stok_aktual": 9032,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 20.2,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 4.848,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.808,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 7.76,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 4.504,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 1.424,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 32.08,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 11,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664833",
                 "qty_dibutuhkan": 5.077,
                 "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664835",
                 "qty_dibutuhkan": 10.154,
                 "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.5,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10664833",
-                "qty_dibutuhkan": 7.615,
-                "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10664835",
-                "qty_dibutuhkan": 15.231,
-                "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 21.333,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.6000000000000001,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 21,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10664833",
-                "qty_dibutuhkan": 10.154,
-                "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10664835",
-                "qty_dibutuhkan": 20.308,
-                "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 32,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 42,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10664833",
-                "qty_dibutuhkan": 19.615,
-                "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10664835",
-                "qty_dibutuhkan": 39.231,
-                "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 64,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 1.6,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "g"
             }
         ],
         "101": [
@@ -23198,73 +8348,55 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.1,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 21,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664833",
                 "qty_dibutuhkan": 10.154,
                 "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664835",
                 "qty_dibutuhkan": 20.308,
                 "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10637707",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "102": [
@@ -23272,73 +8404,55 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 52,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 42.011,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 1.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664833",
                 "qty_dibutuhkan": 10.154,
                 "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664835",
                 "qty_dibutuhkan": 20.308,
                 "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10637707",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "103": [
@@ -23346,289 +8460,73 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 19,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 25.357,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 21,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664833",
                 "qty_dibutuhkan": 10.154,
                 "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664835",
                 "qty_dibutuhkan": 20.308,
                 "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10637707",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 11,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10664833",
-                "qty_dibutuhkan": 5.077,
-                "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10664835",
-                "qty_dibutuhkan": 10.154,
-                "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.5,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10664833",
-                "qty_dibutuhkan": 7.615,
-                "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10664835",
-                "qty_dibutuhkan": 15.231,
-                "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 21.333,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.6000000000000001,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 21,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10664833",
-                "qty_dibutuhkan": 10.154,
-                "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10664835",
-                "qty_dibutuhkan": 20.308,
-                "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 32,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.8,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 42,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10664833",
-                "qty_dibutuhkan": 19.615,
-                "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10664835",
-                "qty_dibutuhkan": 39.231,
-                "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10637707",
-                "qty_dibutuhkan": 64,
-                "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 1.6,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "104": [
@@ -23636,73 +8534,55 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.1,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 21,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664833",
                 "qty_dibutuhkan": 10.154,
                 "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664835",
                 "qty_dibutuhkan": 20.308,
                 "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10637707",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "105": [
@@ -23710,73 +8590,55 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 52,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 42.011,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 1.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664833",
                 "qty_dibutuhkan": 10.154,
                 "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664835",
                 "qty_dibutuhkan": 20.308,
                 "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10637707",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "106": [
@@ -23784,993 +8646,181 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 19,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 25.357,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 21,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664833",
                 "qty_dibutuhkan": 10.154,
                 "nama_bahan": "BAMBOE BUMBU PECEL-200Grx20",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10664835",
                 "qty_dibutuhkan": 20.308,
                 "nama_bahan": "NOCCIO PEANUT BUTTER CRUNCHY-340Grx12",
-                "satuan": "g",
-                "stok_aktual": 5717.456,
-                "safety_stock": 500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10637707",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "TORI UMA SLICE 32G X 32",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.8,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 6,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.957,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10551883",
                 "qty_dibutuhkan": 8,
                 "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10445829",
                 "qty_dibutuhkan": 10.435,
                 "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10673136",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "F AJITSUKE INARIAGE LS",
-                "satuan": "ea",
-                "stok_aktual": 6048,
-                "safety_stock": 80
-            },
-            {
-                "kode_bahan": "10673136",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "F AJITSUKE INARIAGE LS",
-                "satuan": "ea",
-                "stok_aktual": 6048,
-                "safety_stock": 80
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 25.22,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.347,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 8,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10673136",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "F AJITSUKE INARIAGE LS",
-                "satuan": "ea",
-                "stok_aktual": 6048,
-                "safety_stock": 80
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 25.22,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 10.435,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.694,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175860",
                 "qty_dibutuhkan": 11.44,
                 "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 4.425,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175658",
                 "qty_dibutuhkan": 17.699,
                 "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10598494",
                 "qty_dibutuhkan": 1.062,
                 "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.177,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175139",
                 "qty_dibutuhkan": 1.875,
                 "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175659",
                 "qty_dibutuhkan": 1.125,
                 "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10621189",
                 "qty_dibutuhkan": 0.356,
                 "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175672",
                 "qty_dibutuhkan": 8.02,
                 "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "ml"
             },
             {
                 "kode_bahan": "10555808",
                 "qty_dibutuhkan": 10.4,
                 "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 4.425,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 17.699,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 1.062,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.177,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 1.875,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 1.125,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.356,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 8.02,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 5.72,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 5.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 4.425,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 17.699,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 1.062,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.177,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 1.875,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 1.125,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.356,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 8.02,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10673136",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "F AJITSUKE INARIAGE LS",
-                "satuan": "ea",
-                "stok_aktual": 6048,
-                "safety_stock": 80
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 6,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.957,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 8,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 10.435,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10673136",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "F AJITSUKE INARIAGE LS",
-                "satuan": "ea",
-                "stok_aktual": 6048,
-                "safety_stock": 80
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 25.22,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.347,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10551883",
-                "qty_dibutuhkan": 8,
-                "nama_bahan": "CRAB STICK",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10673136",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "F AJITSUKE INARIAGE LS",
-                "satuan": "ea",
-                "stok_aktual": 6048,
-                "safety_stock": 80
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 25.22,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10445829",
-                "qty_dibutuhkan": 10.435,
-                "nama_bahan": "TUNA KATSUO SUNBELL",
-                "satuan": "g",
-                "stok_aktual": 750,
-                "safety_stock": 600
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 9,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 14.694,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 11.44,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 5.05,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 1.212,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 1.94,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 1.12,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.356,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 8.02,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 10.4,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 5.052,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 1.212,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.2,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 1.94,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 1.12,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.356,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 8.02,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10555808",
-                "qty_dibutuhkan": 5.2,
-                "nama_bahan": "ICHI PREMIUM RED SAIKORO",
-                "satuan": "g",
-                "stok_aktual": 7715.5999999999985,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 2.526,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 0.606,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.1,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 0.97,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 0.56,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.178,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 4.01,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175860",
-                "qty_dibutuhkan": 5.72,
-                "nama_bahan": "OCTOPUS",
-                "satuan": "g",
-                "stok_aktual": 18000,
-                "safety_stock": 20000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 2.525,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 0.606,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.1,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 0.97,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 0.56,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10621189",
-                "qty_dibutuhkan": 0.178,
-                "nama_bahan": "OIL FOR TAKOYAKI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 4500
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 4.01,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 75,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582041",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10673137",
                 "qty_dibutuhkan": 14,
                 "nama_bahan": "BANANA FRUIT FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10675409",
                 "qty_dibutuhkan": 22.75,
                 "nama_bahan": "BANANA GINDACO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10592004",
-                "qty_dibutuhkan": 75,
-                "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582040",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "CHOCOLATE FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10673137",
-                "qty_dibutuhkan": 14,
-                "nama_bahan": "BANANA FRUIT FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10675409",
-                "qty_dibutuhkan": 22.75,
-                "nama_bahan": "BANANA GINDACO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10592004",
-                "qty_dibutuhkan": 75,
-                "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10582041",
-                "qty_dibutuhkan": 26.5,
-                "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             }
         ],
         "107": [
@@ -24778,641 +8828,19 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 75,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
-                "kode_bahan": "10592004",
-                "qty_dibutuhkan": 75,
-                "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10582040",
-                "qty_dibutuhkan": 26.5,
-                "nama_bahan": "CHOCOLATE FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10592004",
-                "qty_dibutuhkan": 75,
-                "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10582041",
-                "qty_dibutuhkan": 26.5,
-                "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 15,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 3.33,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10432429",
-                "qty_dibutuhkan": 83.333,
-                "nama_bahan": "TAMAGOYAKI",
-                "satuan": "g",
-                "stok_aktual": 5937.334000000001,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 4,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 3.33,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 12,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 1.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175658",
-                "qty_dibutuhkan": 16.67,
-                "nama_bahan": "TAKOYAKI MIX FLOUR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 50000
-            },
-            {
-                "kode_bahan": "10598494",
-                "qty_dibutuhkan": 1.2,
-                "nama_bahan": "SEASONING DASHI POWDER TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 2100,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175672",
-                "qty_dibutuhkan": 4.2,
-                "nama_bahan": "LILY FLOWER CORN OIL",
-                "satuan": "ml",
-                "stok_aktual": 0,
-                "safety_stock": 40000
-            },
-            {
-                "kode_bahan": "10175859",
-                "qty_dibutuhkan": 260,
-                "nama_bahan": "CABBAGE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 62.5,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175139",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "GINDACO RICE CRISPY",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 5000
-            },
-            {
-                "kode_bahan": "10175659",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "BENI SHOUGA",
-                "satuan": "g",
-                "stok_aktual": 3000,
-                "safety_stock": 3500
-            },
-            {
-                "kode_bahan": "10475869",
-                "qty_dibutuhkan": 14.286,
-                "nama_bahan": "SMOKED BEEF RASHER",
-                "satuan": "g",
-                "stok_aktual": 8372.812000000002,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 10,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 8.34,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 16.66,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10648416",
+                "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
-                "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 12,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 3.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10515062",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "MIKA BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10515063",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "LID BOWL GINDACO 18 CM",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 150
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 4,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 3.33,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10648416",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 12,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 1.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10219886",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 6,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 5.34,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 10.66,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10648416",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 18,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10181050",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10648416",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10181051",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 16,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 13.34,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 26.66,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10648416",
-                "qty_dibutuhkan": 4,
-                "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 48,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 31,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10648416",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175673",
-                "qty_dibutuhkan": 0.25,
-                "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 3,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10175143",
-                "qty_dibutuhkan": 7,
-                "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.67,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.33,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10648416",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 24,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184383",
-                "qty_dibutuhkan": 2.5,
-                "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
-            },
-            {
-                "kode_bahan": "10175144",
-                "qty_dibutuhkan": 32,
-                "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
-            },
-            {
-                "kode_bahan": "10175140",
-                "qty_dibutuhkan": 2,
-                "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10175787",
-                "qty_dibutuhkan": 42.011,
-                "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
-            },
-            {
-                "kode_bahan": "10175666",
-                "qty_dibutuhkan": 27.99,
-                "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10542825",
-                "qty_dibutuhkan": 0.4,
-                "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
-            },
-            {
-                "kode_bahan": "10187066",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "nama_bahan": "PARTY BOX TAIYAKI",
+                "satuan": "ea"
             }
         ],
         "108": [
@@ -25420,321 +8848,91 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 14,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 13.34,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 26.66,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10648416",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10692229",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 14.28,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10592004",
                 "qty_dibutuhkan": 450,
                 "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582040",
                 "qty_dibutuhkan": 79.5,
                 "nama_bahan": "CHOCOLATE FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10582041",
                 "qty_dibutuhkan": 79.5,
                 "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 45,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 9.99,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 20.01,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10591374",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10592004",
-                "qty_dibutuhkan": 450,
-                "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10582041",
-                "qty_dibutuhkan": 159,
-                "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 45,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 9.99,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 20.01,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10591374",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10592004",
-                "qty_dibutuhkan": 450,
-                "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10582041",
-                "qty_dibutuhkan": 106,
-                "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10582040",
-                "qty_dibutuhkan": 14,
-                "nama_bahan": "CHOCOLATE FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10673137",
                 "qty_dibutuhkan": 28,
                 "nama_bahan": "BANANA FRUIT FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10675409",
                 "qty_dibutuhkan": 45.5,
                 "nama_bahan": "BANANA GINDACO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 30,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.66,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.34,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10591374",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
-            },
-            {
-                "kode_bahan": "10592004",
-                "qty_dibutuhkan": 450,
-                "nama_bahan": "TAIYAKI PASTRY SHEET (GRAM)",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
-            },
-            {
-                "kode_bahan": "10582040",
-                "qty_dibutuhkan": 53,
-                "nama_bahan": "CHOCOLATE FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10582041",
-                "qty_dibutuhkan": 67,
-                "nama_bahan": "SONTON VLA MILK FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10673137",
-                "qty_dibutuhkan": 28,
-                "nama_bahan": "BANANA FRUIT FILLING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1000
-            },
-            {
-                "kode_bahan": "10675409",
-                "qty_dibutuhkan": 45.5,
-                "nama_bahan": "BANANA GINDACO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 500
-            },
-            {
-                "kode_bahan": "10692229",
-                "qty_dibutuhkan": 30,
-                "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
-            },
-            {
-                "kode_bahan": "10184385",
-                "qty_dibutuhkan": 6.66,
-                "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10184384",
-                "qty_dibutuhkan": 13.34,
-                "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
-            },
-            {
-                "kode_bahan": "10591374",
-                "qty_dibutuhkan": 1,
-                "nama_bahan": "PARTY BOX TAIYAKI",
-                "satuan": "ea",
-                "stok_aktual": 7005,
-                "safety_stock": 200
+                "satuan": "g"
             }
         ],
         "109": [
@@ -25742,57 +8940,43 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 4,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 3.33,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10648416",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10692229",
                 "qty_dibutuhkan": 12,
                 "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 1.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10219886",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 4",
-                "satuan": "ea",
-                "stok_aktual": 0,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "110": [
@@ -25800,57 +8984,43 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 6,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 5.34,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 10.66,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10648416",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10692229",
                 "qty_dibutuhkan": 18,
                 "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181050",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 6",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 450
+                "satuan": "ea"
             }
         ],
         "111": [
@@ -25858,57 +9028,43 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10648416",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10692229",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10181051",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "BOAT TRAY FOR 8",
-                "satuan": "ea",
-                "stok_aktual": 450,
-                "safety_stock": 350
+                "satuan": "ea"
             }
         ],
         "112": [
@@ -25916,57 +9072,43 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 14,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 13.34,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 26.66,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10648416",
                 "qty_dibutuhkan": 4,
                 "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10692229",
                 "qty_dibutuhkan": 48,
                 "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "113": [
@@ -25974,73 +9116,55 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 31,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10648416",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10692229",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175673",
                 "qty_dibutuhkan": 0.25,
                 "nama_bahan": "GREEN DRIED SEAWEED TAKOYAKI BATTER",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 1500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 3,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "114": [
@@ -26048,97 +9172,73 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 7,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 6.67,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 13.33,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10648416",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10692229",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 2.5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175144",
                 "qty_dibutuhkan": 32,
                 "nama_bahan": "GINDACO TERIYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 9600
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175140",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "FISH SHAVING",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175787",
                 "qty_dibutuhkan": 42.011,
                 "nama_bahan": "EGG GRAMASI",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 15000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 27.99,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10542825",
                 "qty_dibutuhkan": 0.4,
                 "nama_bahan": "NANAMI TOGARASHI (SHICHIMI)",
-                "satuan": "g",
-                "stok_aktual": 7235.200000000266,
-                "safety_stock": 400
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ],
         "115": [
@@ -26146,73 +9246,55 @@ window.GINDACO_SEED = {
                 "kode_bahan": "10175143",
                 "qty_dibutuhkan": 14,
                 "nama_bahan": "GINDACO TAKOYAKI SAUCE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 11500
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184385",
                 "qty_dibutuhkan": 13.34,
                 "nama_bahan": "SHREDDED MOZZARELLA",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184384",
                 "qty_dibutuhkan": 26.66,
                 "nama_bahan": "CHEESE CHEDDAR",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 6000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10648416",
                 "qty_dibutuhkan": 2,
                 "nama_bahan": "PROCHIZ QUICK MELT",
-                "satuan": "ea",
-                "stok_aktual": 6383,
-                "safety_stock": 100
+                "satuan": "ea"
             },
             {
                 "kode_bahan": "10692229",
                 "qty_dibutuhkan": 24,
                 "nama_bahan": "DAIRY MASTER SIGNATURE CHEESE SAUCE",
-                "satuan": "g",
-                "stok_aktual": 4419,
-                "safety_stock": 3000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184383",
                 "qty_dibutuhkan": 5,
                 "nama_bahan": "GRATED PARMESAN",
-                "satuan": "g",
-                "stok_aktual": 4422,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10184382",
                 "qty_dibutuhkan": 6.72,
                 "nama_bahan": "MENTAIKO",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 2000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10175666",
                 "qty_dibutuhkan": 14.28,
                 "nama_bahan": "MAYONNAISE KEWPIE",
-                "satuan": "g",
-                "stok_aktual": 0,
-                "safety_stock": 8000
+                "satuan": "g"
             },
             {
                 "kode_bahan": "10187066",
                 "qty_dibutuhkan": 1,
                 "nama_bahan": "PARTY PACK",
-                "satuan": "ea",
-                "stok_aktual": 3922,
-                "safety_stock": 200
+                "satuan": "ea"
             }
         ]
     },

@@ -210,6 +210,8 @@
         </div>
     </div>
 
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="assets/js/supabase_client.js"></script>
     <script src="assets/js/seed_data.js"></script>
     <script src="assets/js/db.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
@@ -274,19 +276,25 @@
 
         const btn = document.getElementById('btnSubmitRegister');
         btn.disabled = true;
-        btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Mendaftarkan...';
+        btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Mendaftarkan ke Cloud...';
 
-        setTimeout(() => {
-            const res = window.GindacoDB.register(nik, nama, pass, role, outlet, secretCode);
-            if (res.success) {
-                showAlert(`Akun <strong>${nama}</strong> berhasil dibuat. Mengalihkan ke login...`, 'success');
-                setTimeout(() => window.location.replace('login.html'), 1200);
-            } else {
-                showAlert(res.message, 'danger');
+        (async () => {
+            try {
+                const res = await window.GindacoDB.register(nik, nama, pass, role, outlet, secretCode);
+                if (res.success) {
+                    showAlert(`Akun <strong>${nama}</strong> berhasil dibuat dan tersimpan di Cloud Database. Mengalihkan ke login...`, 'success');
+                    setTimeout(() => window.location.replace('login.html'), 1200);
+                } else {
+                    showAlert(res.message, 'danger');
+                    btn.disabled = false;
+                    btn.innerHTML = '<i class="fas fa-user-plus me-2"></i>Daftarkan Akun';
+                }
+            } catch (err) {
+                showAlert('Gagal mendaftar: ' + err.message, 'danger');
                 btn.disabled = false;
                 btn.innerHTML = '<i class="fas fa-user-plus me-2"></i>Daftarkan Akun';
             }
-        }, 250);
+        })();
     }
     </script>
 </body>

@@ -37,6 +37,8 @@
             const navItems = [
                 { id: 'dashboard', href: 'index.html', icon: 'fa-chart-pie', label: 'Dashboard' },
                 { id: 'weekly_forecast', href: 'weekly_forecast.html', icon: 'fa-calendar-week', label: 'Weekly Forecast' },
+                { id: 'impor_penjualan', href: 'impor_penjualan.html', icon: 'fa-file-import', label: 'Impor Penjualan' },
+                { id: 'bom_manager', href: 'bom_manager.html', icon: 'fa-receipt', label: 'Cek & Edit BOM' },
                 { id: 'rekomendasi', href: 'rekomendasi.html', icon: 'fa-clipboard-check', label: 'Rekomendasi SPK' },
                 { id: 'bahan', href: 'bahan.html', icon: 'fa-boxes-stacked', label: 'Data Bahan' },
                 { id: 'historis', href: 'historis.html', icon: 'fa-clock-rotate-left', label: 'Data Historis' },

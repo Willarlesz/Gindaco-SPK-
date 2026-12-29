@@ -13,11 +13,24 @@
     <link rel="stylesheet" href="assets/css/custom.css">
     <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <!-- Auth Guard: Proteksi Akses Sesi Login Gindaco SPK -->
+    <!-- Auth & RBAC Guard: Khusus Store Manager -->
     <script>
         (function() {
             var session = localStorage.getItem('gindaco_current_user');
             if (!session || session === 'null' || session === 'undefined') {
+                window.location.replace('login.html');
+                return;
+            }
+            try {
+                var user = JSON.parse(session);
+                if (!user || !user.nik) {
+                    window.location.replace('login.html');
+                    return;
+                }
+                if (String(user.level || '').toLowerCase() !== 'manager') {
+                    window.location.replace('weekly_forecast.html?denied=1');
+                }
+            } catch (e) {
                 window.location.replace('login.html');
             }
         })();
@@ -197,15 +210,17 @@
     <script src="assets/js/components.js"></script>
 
     <script>
+    let stockChartInstance = null;
+
     document.addEventListener("DOMContentLoaded", async function() {
-        // Render Navbar
+        // Render Navbar reusable yang konsisten dengan seluruh halaman
         Components.renderNavbar('dashboard');
 
         // Dynamic Outlet Badge
         const currentUser = GindacoDB.getCurrentUser();
         const outletBadge = document.getElementById('dashOutletBadge');
-        if (outletBadge && currentUser && currentUser.outlet) {
-            outletBadge.innerText = currentUser.outlet;
+        if (outletBadge) {
+            outletBadge.innerText = (currentUser && currentUser.outlet) ? currentUser.outlet : GindacoDB.getActiveBranch();
         }
 
         // Live Clock
@@ -218,14 +233,115 @@
         updateClock();
         setInterval(updateClock, 30000);
 
-        // Helper untuk render KPIs & widget
+        // Render Chart.js berdasarkan data aktual database
+        function renderStockChart(allBahan) {
+            const canvas = document.getElementById('stockComparisonChart');
+            if (!canvas || typeof Chart === 'undefined') return;
+
+            if (stockChartInstance) {
+                stockChartInstance.destroy();
+                stockChartInstance = null;
+            }
+
+            if (!Array.isArray(allBahan) || allBahan.length === 0) {
+                return;
+            }
+
+            // Pilih 8 bahan baku utama berdasarkan volume operasional aktual (stok aktual + safety stock terbesar)
+            const topMaterials = [...allBahan]
+                .sort((a, b) => {
+                    const volA = (parseFloat(a.stok_aktual) || 0) + (parseFloat(a.safety_stock) || 0);
+                    const volB = (parseFloat(b.stok_aktual) || 0) + (parseFloat(b.safety_stock) || 0);
+                    return volB - volA;
+                })
+                .slice(0, 8);
+
+            const ctx = canvas.getContext('2d');
+            stockChartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: topMaterials.map(b => {
+                        const name = String(b.nama_bahan || b.kode_bahan || '');
+                        return name.length > 16 ? name.substring(0, 16) + '...' : name;
+                    }),
+                    datasets: [
+                        {
+                            label: 'Stok Aktual (Fisik)',
+                            data: topMaterials.map(b => parseFloat(b.stok_aktual) || 0),
+                            backgroundColor: 'rgba(192, 27, 34, 0.85)',
+                            borderColor: '#c01b22',
+                            borderWidth: 1,
+                            borderRadius: 6
+                        },
+                        {
+                            label: 'Safety Stock',
+                            data: topMaterials.map(b => parseFloat(b.safety_stock) || 0),
+                            backgroundColor: 'rgba(234, 88, 12, 0.45)',
+                            borderColor: '#ea580c',
+                            borderWidth: 1,
+                            borderRadius: 6
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: {
+                        mode: 'index',
+                        intersect: false
+                    },
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                            labels: {
+                                font: { family: "'Plus Jakarta Sans', sans-serif", size: 12, weight: '600' }
+                            }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                title: function(items) {
+                                    if (!items.length) return '';
+                                    const item = topMaterials[items[0].dataIndex];
+                                    return item ? `${item.nama_bahan} (${item.kode_bahan})` : '';
+                                },
+                                label: function(context) {
+                                    const item = topMaterials[context.dataIndex];
+                                    const unit = item && item.satuan ? item.satuan : '';
+                                    const val = Number(context.parsed.y || 0).toLocaleString('id-ID');
+                                    return `${context.dataset.label}: ${val} ${unit}`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grid: { color: '#f1f5f9' },
+                            ticks: {
+                                callback: function(value) {
+                                    return Number(value).toLocaleString('id-ID');
+                                }
+                            }
+                        },
+                        x: {
+                            grid: { display: false },
+                            ticks: {
+                                font: { family: "'Plus Jakarta Sans', sans-serif", size: 11 }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        // Helper untuk render seluruh KPI, widget stok kritis, dan grafik
         function renderDashboardData() {
             const allBahan = GindacoDB.getBahanBaku();
             const allMenus = GindacoDB.getMenus();
             const allHistoris = GindacoDB.getHistoris();
 
-            // Count Kritis
-            const kritisItems = allBahan.filter(b => b.stok_aktual <= (b.safety_stock || 1000));
+            // Hitung bahan kritis konsisten dengan modul Data Bahan (stok_aktual <= safety_stock)
+            const kritisItems = allBahan.filter(b => (parseFloat(b.stok_aktual) || 0) <= (parseFloat(b.safety_stock) || 0));
 
             // Update KPIs
             document.getElementById('kpiTotalBahan').innerText = allBahan.length.toLocaleString('id-ID');
@@ -235,111 +351,69 @@
 
             // Render Widget Bahan Kritis
             const kritisContainer = document.getElementById('kritisListGroup');
-            if (!kritisContainer) return;
-
-            if (kritisItems.length === 0) {
-                kritisContainer.innerHTML = `
-                    <div class="p-4 text-center text-success">
-                        <i class="fas fa-circle-check fs-1 mb-2"></i>
-                        <p class="mb-0 fw-semibold">Semua stok bahan berada dalam level aman!</p>
-                    </div>
-                `;
-            } else {
-                const sortedKritis = [...kritisItems].sort((a,b) => (a.stok_aktual - a.safety_stock) - (b.stok_aktual - b.safety_stock)).slice(0, 5);
-                kritisContainer.innerHTML = sortedKritis.map(b => {
-                    const deficit = (b.stok_aktual - b.safety_stock);
-                    return `
-                        <div class="list-group-item d-flex justify-content-between align-items-center px-4 py-3 border-start-0 border-end-0">
-                            <div>
-                                <span class="badge bg-secondary font-monospace me-2">${b.kode_bahan}</span>
-                                <span class="fw-semibold text-dark">${b.nama_bahan}</span>
-                                <div class="text-xs text-muted mt-1">
-                                    Stok Saat Ini: <strong class="text-danger">${b.stok_aktual.toLocaleString('id-ID')} ${b.satuan}</strong> &bull;
-                                    Safety Stock: <strong>${b.safety_stock.toLocaleString('id-ID')} ${b.satuan}</strong>
-                                </div>
-                            </div>
-                            <div class="text-end">
-                                <span class="badge bg-danger-subtle text-danger border border-danger-subtle px-2 py-1">
-                                    Defisit: ${Math.abs(deficit).toLocaleString('id-ID')} ${b.satuan}
-                                </span>
-                            </div>
+            if (kritisContainer) {
+                if (allBahan.length === 0) {
+                    kritisContainer.innerHTML = `
+                        <div class="p-4 text-center text-muted">
+                            <i class="fas fa-box-open fs-2 mb-2 d-block"></i>
+                            <p class="mb-0 small">Belum ada data bahan baku terdaftar.</p>
                         </div>
                     `;
-                }).join('');
-            }
-        }
-
-        // Render langsung dari cache
-        renderDashboardData();
-
-        // Background sync dari cloud database Supabase
-        try {
-            await GindacoDB.loadBahanBakuAsync();
-            renderDashboardData();
-        } catch (e) {
-            console.warn("Dashboard sync warning:", e);
-        }
-    });
-                    <div class="list-group-item d-flex justify-content-between align-items-center py-3">
-                        <div>
-                            <span class="badge bg-light text-dark border font-monospace me-1">${b.kode_bahan}</span>
-                            <strong class="text-dark d-block mt-1">${b.nama_bahan}</strong>
-                            <small class="text-muted">Stok: ${b.stok_aktual.toLocaleString('id-ID')} ${b.satuan} &bull; Target: ${b.safety_stock.toLocaleString('id-ID')} ${b.satuan}</small>
+                } else if (kritisItems.length === 0) {
+                    kritisContainer.innerHTML = `
+                        <div class="p-4 text-center text-success">
+                            <i class="fas fa-circle-check fs-1 mb-2"></i>
+                            <p class="mb-0 fw-semibold">Semua stok bahan berada dalam level aman!</p>
                         </div>
-                        <span class="badge bg-danger-subtle text-danger border border-danger-subtle fs-6 font-monospace">
-                            ${deficit <= 0 ? 'Defisit ' + Math.abs(deficit).toLocaleString('id-ID') : 'Mendekati'}
-                        </span>
-                    </div>
-                `;
-            }).join('');
-        }
+                    `;
+                } else {
+                    const sortedKritis = [...kritisItems]
+                        .sort((a, b) => ((parseFloat(a.stok_aktual) || 0) - (parseFloat(a.safety_stock) || 0)) - ((parseFloat(b.stok_aktual) || 0) - (parseFloat(b.safety_stock) || 0)))
+                        .slice(0, 6);
 
-        // Render Chart.js
-        const sampleBahan = allBahan.slice(0, 6);
-        const ctx = document.getElementById('stockComparisonChart').getContext('2d');
-        new Chart(ctx, {
-            type: 'bar',
-            data: {
-                labels: sampleBahan.map(b => b.nama_bahan.length > 15 ? b.nama_bahan.substring(0, 15) + '...' : b.nama_bahan),
-                datasets: [
-                    {
-                        label: 'Stok Aktual (Fisik)',
-                        data: sampleBahan.map(b => b.stok_aktual),
-                        backgroundColor: 'rgba(192, 27, 34, 0.85)',
-                        borderColor: '#c01b22',
-                        borderWidth: 1,
-                        borderRadius: 6
-                    },
-                    {
-                        label: 'Safety Stock',
-                        data: sampleBahan.map(b => b.safety_stock),
-                        backgroundColor: 'rgba(234, 88, 12, 0.45)',
-                        borderColor: '#ea580c',
-                        borderWidth: 1,
-                        borderRadius: 6
-                    }
-                ]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: {
-                        position: 'top',
-                        labels: { font: { family: 'Inter', size: 12 } }
-                    }
-                },
-                scales: {
-                    y: {
-                        beginAtZero: true,
-                        grid: { color: '#f3f4f6' }
-                    },
-                    x: {
-                        grid: { display: false }
-                    }
+                    kritisContainer.innerHTML = sortedKritis.map(b => {
+                        const stok = parseFloat(b.stok_aktual) || 0;
+                        const safe = parseFloat(b.safety_stock) || 0;
+                        const deficit = parseFloat((stok - safe).toFixed(2));
+                        return `
+                            <div class="list-group-item d-flex justify-content-between align-items-center px-4 py-3 border-start-0 border-end-0">
+                                <div class="me-2">
+                                    <span class="badge bg-light text-dark border font-monospace me-1">${b.kode_bahan}</span>
+                                    <span class="fw-semibold text-dark">${b.nama_bahan}</span>
+                                    <div class="small text-muted mt-1">
+                                        Stok: <strong class="text-danger">${stok.toLocaleString('id-ID')} ${b.satuan}</strong> &bull;
+                                        Safety: <strong>${safe.toLocaleString('id-ID')} ${b.satuan}</strong>
+                                    </div>
+                                </div>
+                                <div class="text-end flex-shrink-0">
+                                    <span class="badge bg-danger-subtle text-danger border border-danger-subtle px-2 py-1 font-monospace">
+                                        ${deficit < 0 ? 'Defisit ' + Math.abs(deficit).toLocaleString('id-ID') + ' ' + b.satuan : 'Batas Kritis'}
+                                    </span>
+                                </div>
+                            </div>
+                        `;
+                    }).join('');
                 }
             }
-        });
+
+            // Render Grafik Perbandingan Stok
+            renderStockChart(allBahan);
+        }
+
+        // Render awal langsung dari cache lokal
+        renderDashboardData();
+
+        // Sinkronisasi data aktual dari Supabase Cloud Database
+        try {
+            await Promise.all([
+                GindacoDB.loadBahanBakuAsync(),
+                GindacoDB.loadMenusAsync(),
+                GindacoDB.loadSalesImportHistoryAsync()
+            ]);
+            renderDashboardData();
+        } catch (e) {
+            console.warn("Dashboard cloud sync warning:", e);
+        }
     });
     </script>
 </body>

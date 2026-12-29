@@ -32,11 +32,24 @@
             color: #047857 !important;
         }
     </style>
-    <!-- Auth Guard: Proteksi Akses Sesi Login Gindaco SPK -->
+    <!-- Auth & RBAC Guard: Khusus Store Manager -->
     <script>
         (function() {
             var session = localStorage.getItem('gindaco_current_user');
             if (!session || session === 'null' || session === 'undefined') {
+                window.location.replace('login.html');
+                return;
+            }
+            try {
+                var user = JSON.parse(session);
+                if (!user || !user.nik) {
+                    window.location.replace('login.html');
+                    return;
+                }
+                if (String(user.level || '').toLowerCase() !== 'manager') {
+                    window.location.replace('weekly_forecast.html?denied=1');
+                }
+            } catch (e) {
                 window.location.replace('login.html');
             }
         })();
@@ -564,6 +577,7 @@
     }
 
     function saveSPKStateToStorage() {
+        GindacoDB.assertManager('Simpan Sesi Rekomendasi SPK');
         const state = {
             materials: spkMaterials,
             buffer_unit: currentBufferUnit,

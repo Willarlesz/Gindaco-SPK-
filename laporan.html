@@ -13,11 +13,24 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/css/custom.css">
-    <!-- Auth Guard: Proteksi Akses Sesi Login Gindaco SPK -->
+    <!-- Auth & RBAC Guard: Khusus Store Manager -->
     <script>
         (function() {
             var session = localStorage.getItem('gindaco_current_user');
             if (!session || session === 'null' || session === 'undefined') {
+                window.location.replace('login.html');
+                return;
+            }
+            try {
+                var user = JSON.parse(session);
+                if (!user || !user.nik) {
+                    window.location.replace('login.html');
+                    return;
+                }
+                if (String(user.level || '').toLowerCase() !== 'manager') {
+                    window.location.replace('weekly_forecast.html?denied=1');
+                }
+            } catch (e) {
                 window.location.replace('login.html');
             }
         })();
@@ -172,15 +185,25 @@
     <script src="assets/js/components.js"></script>
 
     <script>
-    document.addEventListener("DOMContentLoaded", function() {
+    document.addEventListener("DOMContentLoaded", async function() {
         Components.renderNavbar('laporan');
 
-        const allHistoris = GindacoDB.getHistoris();
-        const allBahan = GindacoDB.getBahanBaku();
-        const kritisCount = allBahan.filter(b => b.stok_aktual <= (b.safety_stock || 1000)).length;
+        function renderLaporanStats() {
+            const allHistoris = GindacoDB.getHistoris();
+            const allBahan = GindacoDB.getBahanBaku();
+            const kritisCount = allBahan.filter(b => (parseFloat(b.stok_aktual) || 0) <= (parseFloat(b.safety_stock) || 0)).length;
 
-        document.getElementById('txtTotalHistoris').innerText = `${allHistoris.length} Baris Data`;
-        document.getElementById('txtTotalKritis').innerText = `${kritisCount} Item Kritis`;
+            document.getElementById('txtTotalHistoris').innerText = `${allHistoris.length} Baris Data`;
+            document.getElementById('txtTotalKritis').innerText = `${kritisCount} Item Kritis`;
+        }
+
+        renderLaporanStats();
+        try {
+            await GindacoDB.loadBahanBakuAsync();
+            renderLaporanStats();
+        } catch (e) {
+            console.warn("Laporan sync warning:", e);
+        }
     });
     </script>
 </body>

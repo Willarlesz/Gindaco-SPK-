@@ -13,11 +13,24 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/css/custom.css">
-    <!-- Auth Guard: Proteksi Akses Sesi Login Gindaco SPK -->
+    <!-- Auth & RBAC Guard: Khusus Store Manager -->
     <script>
         (function() {
             var session = localStorage.getItem('gindaco_current_user');
             if (!session || session === 'null' || session === 'undefined') {
+                window.location.replace('login.html');
+                return;
+            }
+            try {
+                var user = JSON.parse(session);
+                if (!user || !user.nik) {
+                    window.location.replace('login.html');
+                    return;
+                }
+                if (String(user.level || '').toLowerCase() !== 'manager') {
+                    window.location.replace('weekly_forecast.html?denied=1');
+                }
+            } catch (e) {
                 window.location.replace('login.html');
             }
         })();
@@ -141,18 +154,33 @@
     function loadHistorisTable() {
         const rawHistoris = GindacoDB.getHistoris();
         const allBahan = GindacoDB.getBahanBaku();
-        const bahanMap = {};
-        allBahan.forEach(b => bahanMap[b.id] = b);
+        const seedBahan = (window.GINDACO_SEED && Array.isArray(window.GINDACO_SEED.bahan_baku)) ? window.GINDACO_SEED.bahan_baku : [];
+
+        const bahanById = {};
+        const bahanByKode = {};
+        seedBahan.forEach(b => {
+            bahanById[b.id] = b;
+            bahanByKode[String(b.kode_bahan).trim()] = b;
+        });
+        allBahan.forEach(b => {
+            bahanById[b.id] = b;
+            bahanByKode[String(b.kode_bahan).trim()] = b;
+        });
 
         historisList = rawHistoris.map(h => {
-            const b = bahanMap[h.id_bahan] || { kode_bahan: '-', nama_bahan: 'Bahan ID #' + h.id_bahan, satuan: 'unit' };
+            const byKode = h.kode_bahan ? bahanByKode[String(h.kode_bahan).trim()] : null;
+            const b = byKode || bahanById[h.id_bahan] || {
+                kode_bahan: h.kode_bahan || '-',
+                nama_bahan: h.nama_bahan || ('Bahan ID #' + h.id_bahan),
+                satuan: h.satuan || 'unit'
+            };
             return {
                 id: h.id,
                 periode: h.periode,
                 kode_bahan: b.kode_bahan,
                 nama_bahan: b.nama_bahan,
                 satuan: b.satuan,
-                pemakaian: h.pemakaian_aktual
+                pemakaian: parseFloat(h.pemakaian_aktual) || 0
             };
         });
 

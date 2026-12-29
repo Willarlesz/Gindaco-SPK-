@@ -13,11 +13,24 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/css/custom.css">
-    <!-- Auth Guard: Proteksi Akses Sesi Login Gindaco SPK -->
+    <!-- Auth & RBAC Guard: Khusus Store Manager -->
     <script>
         (function() {
             var session = localStorage.getItem('gindaco_current_user');
             if (!session || session === 'null' || session === 'undefined') {
+                window.location.replace('login.html');
+                return;
+            }
+            try {
+                var user = JSON.parse(session);
+                if (!user || !user.nik) {
+                    window.location.replace('login.html');
+                    return;
+                }
+                if (String(user.level || '').toLowerCase() !== 'manager') {
+                    window.location.replace('weekly_forecast.html?denied=1');
+                }
+            } catch (e) {
                 window.location.replace('login.html');
             }
         })();
@@ -307,6 +320,7 @@
     }
 
     async function submitTambahBahan() {
+        GindacoDB.assertManager('Tambah Master Bahan Baku');
         const kode = document.getElementById('tambahKode').value.trim();
         const nama = document.getElementById('tambahNama').value.trim();
         const satuan = document.getElementById('tambahSatuan').value.trim();
@@ -336,6 +350,7 @@
     }
 
     async function deleteBahanItem(id, nama) {
+        GindacoDB.assertManager('Hapus Master Bahan Baku');
         if (confirm(`Yakin ingin menghapus bahan baku "${nama}" dari sistem?`)) {
             await GindacoDB.deleteBahanBaku(id);
             loadBahanTable();

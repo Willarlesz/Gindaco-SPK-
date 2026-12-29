@@ -14,11 +14,24 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/css/custom.css">
 
-    <!-- Auth Guard -->
+    <!-- Auth & RBAC Guard: Khusus Store Manager -->
     <script>
         (function() {
             var session = localStorage.getItem('gindaco_current_user');
             if (!session || session === 'null' || session === 'undefined') {
+                window.location.replace('login.html');
+                return;
+            }
+            try {
+                var user = JSON.parse(session);
+                if (!user || !user.nik) {
+                    window.location.replace('login.html');
+                    return;
+                }
+                if (String(user.level || '').toLowerCase() !== 'manager') {
+                    window.location.replace('weekly_forecast.html?denied=1');
+                }
+            } catch (e) {
                 window.location.replace('login.html');
             }
         })();
@@ -156,12 +169,17 @@
                 </div>
             </div>
 
+            <!-- Inline Status / Error / Success Alert Banner -->
+            <div id="importAlertBox" class="mb-3 d-none"></div>
+
+            <!-- File Input placed outside uploadZone to prevent click bubbling & DOM loss -->
+            <input type="file" id="csvFileInput" accept=".csv,text/csv" class="d-none">
+
             <!-- Upload Zone -->
-            <div id="uploadZone" class="upload-zone mb-3" onclick="document.getElementById('csvFileInput').click()">
-                <div class="upload-icon"><i class="fas fa-file-csv"></i></div>
-                <div class="fw-semibold text-slate-700 mb-1">Klik atau seret file CSV ke sini</div>
-                <div class="text-muted small">Format: .csv dari POS Gindaco &bull; Maks 5 MB</div>
-                <input type="file" id="csvFileInput" accept=".csv" class="d-none">
+            <div id="uploadZone" class="upload-zone mb-3" role="button" tabindex="0" aria-label="Pilih file CSV penjualan">
+                <div class="upload-icon" id="uploadZoneIcon"><i class="fas fa-file-csv"></i></div>
+                <div class="fw-semibold text-slate-700 mb-1" id="uploadZoneTitle">Klik atau seret file CSV ke sini</div>
+                <div class="text-muted small" id="uploadZoneSubtitle">Format: .csv dari POS Gindaco &bull; Maks 5 MB</div>
             </div>
 
             <div class="row g-3 align-items-end">
@@ -250,15 +268,15 @@
 
             <!-- Action Bar -->
             <div class="action-bar mt-3 pt-3 border-top border-slate-100">
-                <button id="btnKonfirmasi" class="btn btn-gindaco" onclick="confirmDeduction()">
+                <button id="btnKonfirmasi" type="button" class="btn btn-gindaco" onclick="confirmDeduction()">
                     <i class="fas fa-check-double me-2"></i> Konfirmasi &amp; Kurangi Stok
                 </button>
-                <button class="btn btn-soft" onclick="cancelPreview()">
+                <button id="btnBatalPreview" type="button" class="btn btn-soft" onclick="cancelPreview()">
                     <i class="fas fa-xmark me-1"></i> Batal
                 </button>
                 <span class="text-muted small ms-auto">
                     <i class="fas fa-triangle-exclamation text-warning me-1"></i>
-                    Tindakan ini akan langsung mengubah data stok bahan di database lokal.
+                    Tindakan ini akan memotong stok bahan baku secara otomatis &amp; menyimpan riwayat impor ke database.
                 </span>
             </div>
         </div>
@@ -358,90 +376,237 @@
     //  IMPOR PENJUALAN — Main Controller
     // ════════════════════════════════════════════════════════════════
 
+    const MAX_CSV_FILE_BYTES = 5 * 1024 * 1024; // 5 MB
+
     let csvRawText = '';
     let csvFilename = '';
-    let previewRows = [];   // { id, kode_bahan, nama_bahan, satuan, stok_awal, jumlah_terpakai, sisa_stok, safety_stock }
+    let previewRows = [];   // { id, kode_bahan, nama_bahan, satuan, stok_awal, jumlah_terpakai, sisa_stok, safety_stock, breakdown }
     let pendingMenuSalesMap = {};
+    let pendingMenuSalesArray = [];
+    let pendingTotalRawRows = 0;
+    let isReadingFile = false;
+    let isParsingCSV = false;
+    let isProcessingImport = false;
+    let isRollingBack = false;
 
     // ── Init ────────────────────────────────────────────────────────
     document.addEventListener('DOMContentLoaded', async () => {
         Components.renderNavbar('impor_penjualan');
         Components.renderPrintHeader('print-header-container', 'Laporan Impor Penjualan & Potongan Stok Otomatis');
         Components.renderPrintFooter('print-footer-container');
-        renderHistory();
         setupUploadZone();
+        renderHistory();
 
         // Background sync with Supabase for active branch
         try {
             await Promise.all([
                 GindacoDB.loadBahanBakuAsync(),
                 GindacoDB.loadSalesImportHistoryAsync(),
-                GindacoDB.loadBOMRecipesAsync()
+                GindacoDB.loadBOMRecipesAsync(),
+                GindacoDB.loadMenusAsync()
             ]);
             renderHistory();
+            if (csvRawText.trim() && !document.getElementById('previewSection').classList.contains('d-none')) {
+                parseAndPreview(true);
+            }
         } catch (err) {
             console.warn('Supabase sync error on impor_penjualan:', err);
         }
     });
-    });
+
+    // ── Inline Alert Helper ─────────────────────────────────────────
+    function showImportAlert(messageHtml, type = 'info') {
+        const box = document.getElementById('importAlertBox');
+        if (!box) return;
+        const iconMap = {
+            success: 'fa-circle-check',
+            danger: 'fa-circle-xmark',
+            warning: 'fa-triangle-exclamation',
+            info: 'fa-circle-info'
+        };
+        const icon = iconMap[type] || 'fa-circle-info';
+        box.className = 'mb-3';
+        box.innerHTML = `
+            <div class="alert alert-${type} alert-dismissible fade show d-flex align-items-start gap-2 rounded-3 mb-0 py-2 px-3 small shadow-sm" role="alert">
+                <i class="fas ${icon} mt-1 flex-shrink-0"></i>
+                <div class="flex-grow-1">${messageHtml}</div>
+                <button type="button" class="btn-close py-2" onclick="clearImportAlert()" aria-label="Tutup"></button>
+            </div>
+        `;
+    }
+
+    function clearImportAlert() {
+        const box = document.getElementById('importAlertBox');
+        if (!box) return;
+        box.className = 'mb-3 d-none';
+        box.innerHTML = '';
+    }
+
+    function updateUploadZoneUI(state, titleText, subtitleText) {
+        const iconEl = document.getElementById('uploadZoneIcon');
+        const titleEl = document.getElementById('uploadZoneTitle');
+        const subEl = document.getElementById('uploadZoneSubtitle');
+        if (!iconEl || !titleEl || !subEl) return;
+
+        if (state === 'loading') {
+            iconEl.className = 'upload-icon text-danger';
+            iconEl.innerHTML = '<span class="spinner-border text-danger" role="status"></span>';
+            titleEl.className = 'fw-semibold text-danger mb-1';
+            titleEl.textContent = titleText || 'Membaca file CSV...';
+            subEl.textContent = subtitleText || 'Mohon tunggu sebentar';
+        } else if (state === 'loaded') {
+            iconEl.className = 'upload-icon text-success';
+            iconEl.innerHTML = '<i class="fas fa-file-circle-check"></i>';
+            titleEl.className = 'fw-semibold text-success mb-1';
+            titleEl.textContent = titleText;
+            subEl.textContent = subtitleText;
+        } else if (state === 'error') {
+            iconEl.className = 'upload-icon text-danger';
+            iconEl.innerHTML = '<i class="fas fa-file-circle-xmark"></i>';
+            titleEl.className = 'fw-semibold text-danger mb-1';
+            titleEl.textContent = titleText || 'File tidak valid';
+            subEl.textContent = subtitleText || 'Klik untuk memilih file .csv yang sesuai';
+        } else {
+            iconEl.className = 'upload-icon';
+            iconEl.innerHTML = '<i class="fas fa-file-csv"></i>';
+            titleEl.className = 'fw-semibold text-slate-700 mb-1';
+            titleEl.textContent = 'Klik atau seret file CSV ke sini';
+            subEl.textContent = 'Format: .csv dari POS Gindaco • Maks 5 MB';
+        }
+    }
 
     // ── Upload Zone Setup ───────────────────────────────────────────
     function setupUploadZone() {
         const zone = document.getElementById('uploadZone');
         const fileInput = document.getElementById('csvFileInput');
+        if (!zone || !fileInput) return;
 
-        zone.addEventListener('dragover', e => { e.preventDefault(); zone.classList.add('drag-over'); });
+        zone.addEventListener('click', () => {
+            if (isReadingFile || isProcessingImport) return;
+            fileInput.value = '';
+            fileInput.click();
+        });
+
+        zone.addEventListener('keydown', e => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                if (!isReadingFile && !isProcessingImport) {
+                    fileInput.value = '';
+                    fileInput.click();
+                }
+            }
+        });
+
+        zone.addEventListener('dragover', e => {
+            e.preventDefault();
+            if (!isProcessingImport) zone.classList.add('drag-over');
+        });
         zone.addEventListener('dragleave', () => zone.classList.remove('drag-over'));
         zone.addEventListener('drop', e => {
             e.preventDefault();
             zone.classList.remove('drag-over');
-            const file = e.dataTransfer.files[0];
+            if (isReadingFile || isProcessingImport) return;
+            const file = e.dataTransfer && e.dataTransfer.files ? e.dataTransfer.files[0] : null;
             if (file) handleFileSelected(file);
         });
 
         fileInput.addEventListener('change', e => {
-            const file = e.target.files[0];
+            const file = e.target.files ? e.target.files[0] : null;
             if (file) handleFileSelected(file);
         });
     }
 
     function handleFileSelected(file) {
-        if (!file.name.endsWith('.csv')) {
+        if (isReadingFile || isProcessingImport) return;
+        clearImportAlert();
+
+        // 1. Validasi ekstensi file (.csv case-insensitive)
+        if (!file || !/\.csv$/i.test(file.name)) {
+            csvRawText = '';
+            csvFilename = '';
+            document.getElementById('inputFilename').value = '';
+            document.getElementById('btnParseCSV').disabled = true;
+            document.getElementById('previewSection').classList.add('d-none');
+            document.getElementById('parseInfoBar').classList.add('d-none');
+            updateUploadZoneUI('error', 'Format File Tidak Didukung', `File "${file ? file.name : ''}" bukan file .csv`);
+            const errMsg = `Format file <strong>${escHtml(file ? file.name : '')}</strong> tidak didukung. Harap pilih file dengan ekstensi <strong>.csv</strong> hasil ekspor POS Gindaco.`;
+            showImportAlert(errMsg, 'danger');
             showToast('Format file tidak valid. Hanya file .csv yang diterima.', 'danger');
             return;
         }
-        csvFilename = file.name;
-        document.getElementById('inputFilename').value = file.name;
-        if (!document.getElementById('inputPeriode').value.trim()) {
-            // Auto-suggest periode from filename
-            document.getElementById('inputPeriode').value = file.name.replace(/\.csv$/i, '');
+
+        // 2. Validasi ukuran file (kosong atau > 5 MB)
+        if (file.size === 0) {
+            csvRawText = '';
+            csvFilename = '';
+            document.getElementById('inputFilename').value = '';
+            document.getElementById('btnParseCSV').disabled = true;
+            document.getElementById('previewSection').classList.add('d-none');
+            document.getElementById('parseInfoBar').classList.add('d-none');
+            updateUploadZoneUI('error', 'File CSV Kosong', `${file.name} (0 KB)`);
+            showImportAlert(`File <strong>${escHtml(file.name)}</strong> kosong (0 byte). Pastikan file berisi data penjualan POS.`, 'danger');
+            showToast('File CSV kosong (0 byte).', 'danger');
+            return;
         }
+
+        if (file.size > MAX_CSV_FILE_BYTES) {
+            csvRawText = '';
+            csvFilename = '';
+            document.getElementById('inputFilename').value = '';
+            document.getElementById('btnParseCSV').disabled = true;
+            document.getElementById('previewSection').classList.add('d-none');
+            document.getElementById('parseInfoBar').classList.add('d-none');
+            const sizeMb = (file.size / (1024 * 1024)).toFixed(2);
+            updateUploadZoneUI('error', 'Ukuran File Melebihi Batas', `${file.name} (${sizeMb} MB > Maks 5 MB)`);
+            showImportAlert(`Ukuran file <strong>${escHtml(file.name)}</strong> (${sizeMb} MB) melebihi batas maksimal <strong>5 MB</strong>.`, 'danger');
+            showToast('Ukuran file melebihi batas maksimal 5 MB.', 'danger');
+            return;
+        }
+
+        // 3. Pembacaan isi file dengan indikator loading
+        isReadingFile = true;
+        document.getElementById('btnParseCSV').disabled = true;
+        updateUploadZoneUI('loading', `Membaca ${file.name}...`, 'Memeriksa struktur dan encoding file...');
+
         const reader = new FileReader();
         reader.onload = e => {
-            csvRawText = e.target.result;
+            isReadingFile = false;
+            csvRawText = String(e.target.result || '');
+            csvFilename = file.name;
+            document.getElementById('inputFilename').value = file.name;
+            if (!document.getElementById('inputPeriode').value.trim()) {
+                document.getElementById('inputPeriode').value = file.name.replace(/\.csv$/i, '');
+            }
             document.getElementById('btnParseCSV').disabled = false;
-            showToast('File berhasil dimuat: ' + file.name, 'success');
-            // Update upload zone label
-            const zone = document.getElementById('uploadZone');
-            zone.innerHTML = `
-                <div class="upload-icon text-success"><i class="fas fa-file-circle-check"></i></div>
-                <div class="fw-semibold text-success mb-1">${escHtml(file.name)}</div>
-                <div class="text-muted small">${(file.size / 1024).toFixed(1)} KB &bull; Siap dianalisis</div>
-                <input type="file" id="csvFileInput" accept=".csv" class="d-none">
-            `;
-            document.getElementById('csvFileInput').addEventListener('change', e => {
-                const f = e.target.files[0];
-                if (f) handleFileSelected(f);
-            });
+            updateUploadZoneUI('loaded', file.name, `${(file.size / 1024).toFixed(1)} KB • Klik untuk mengganti file`);
+
+            // Langsung validasi struktur & tampilkan preview otomatis
+            parseAndPreview(false);
+        };
+        reader.onerror = () => {
+            isReadingFile = false;
+            csvRawText = '';
+            document.getElementById('btnParseCSV').disabled = true;
+            updateUploadZoneUI('error', 'Gagal Membaca File', 'Terjadi kesalahan pembacaan file dari perangkat');
+            showImportAlert(`Gagal membaca file <strong>${escHtml(file.name)}</strong>. Pastikan file tidak rusak atau terkunci aplikasi lain.`, 'danger');
+            showToast('Gagal membaca file CSV.', 'danger');
         };
         reader.readAsText(file, 'UTF-8');
     }
 
     // ── Load Sample ─────────────────────────────────────────────────
     async function loadSampleCSV() {
+        if (isReadingFile || isParsingCSV || isProcessingImport) return;
+        const btnSample = document.getElementById('btnLoadSample');
+        const origHtml = btnSample.innerHTML;
+        isReadingFile = true;
+        btnSample.disabled = true;
+        btnSample.innerHTML = '<span class="spinner-border spinner-border-sm me-1"></span> Memuat...';
+        clearImportAlert();
+
         try {
             const resp = await fetch('sample_monthly_sales.csv');
-            if (!resp.ok) throw new Error('File tidak ditemukan');
+            if (!resp.ok) throw new Error(`HTTP ${resp.status} — File sample_monthly_sales.csv tidak ditemukan`);
             csvRawText = await resp.text();
             csvFilename = 'sample_monthly_sales.csv';
             document.getElementById('inputFilename').value = csvFilename;
@@ -449,98 +614,151 @@
                 document.getElementById('inputPeriode').value = 'Sampel POS Oktober 2026';
             }
             document.getElementById('btnParseCSV').disabled = false;
-            showToast('Sampel CSV berhasil dimuat.', 'success');
+            updateUploadZoneUI('loaded', csvFilename, `${(csvRawText.length / 1024).toFixed(1)} KB • Sampel POS dimuat`);
+            parseAndPreview(false);
         } catch (err) {
+            updateUploadZoneUI('error', 'Gagal Memuat Sampel', err.message);
+            showImportAlert(`Gagal memuat sampel CSV: <strong>${escHtml(err.message)}</strong>`, 'danger');
             showToast('Gagal memuat sampel CSV: ' + err.message, 'danger');
+        } finally {
+            isReadingFile = false;
+            btnSample.disabled = false;
+            btnSample.innerHTML = origHtml;
         }
     }
 
     // ── Parse & Preview ─────────────────────────────────────────────
-    function parseAndPreview() {
+    function parseAndPreview(silent = false) {
+        if (isParsingCSV || isProcessingImport) return;
         if (!csvRawText.trim()) {
+            showImportAlert('Silakan pilih file CSV penjualan terlebih dahulu sebelum melakukan analisis.', 'warning');
             showToast('Belum ada file CSV yang dimuat.', 'warning');
             return;
         }
 
-        // Use existing GindacoDB parser
-        let parsed;
+        const btnParse = document.getElementById('btnParseCSV');
+        const origBtnHtml = btnParse.innerHTML;
+        isParsingCSV = true;
+        btnParse.disabled = true;
+        btnParse.innerHTML = '<span class="spinner-border spinner-border-sm me-1"></span> Menganalisis...';
+
         try {
-            parsed = GindacoDB.parseMonthlyPOSCSV(csvRawText);
-        } catch (e) {
-            showToast('Gagal membaca CSV: ' + e.message, 'danger');
-            return;
-        }
+            const parsed = GindacoDB.parseMonthlyPOSCSV(csvRawText);
+            const { menuSalesMap, menuSalesArray, totalRawRows, suggestedPeriode } = parsed;
 
-        const { menuSalesMap, totalRawRows } = parsed;
-        pendingMenuSalesMap = menuSalesMap;
+            pendingMenuSalesMap = menuSalesMap;
+            pendingMenuSalesArray = menuSalesArray || [];
+            pendingTotalRawRows = totalRawRows || 0;
 
-        // Count mapped vs unmapped
-        const allKeys = Object.keys(menuSalesMap);
-        const mappedCount = allKeys.length;
+            if (suggestedPeriode && (!document.getElementById('inputPeriode').value.trim() || document.getElementById('inputPeriode').value.trim() === csvFilename.replace(/\.csv$/i, ''))) {
+                document.getElementById('inputPeriode').value = suggestedPeriode + ' (' + csvFilename.replace(/\.csv$/i, '') + ')';
+            }
 
-        // Explode to ingredients with full transparency breakdown
-        const { ingredientUsage, breakdown } = GindacoDB.explodeMenuSalesWithBreakdown(menuSalesMap);
-
-        // Build preview rows (only bahan with usage > 0)
-        const allBahan = GindacoDB.getBahanBaku();
-        previewRows = allBahan
-            .filter(b => (ingredientUsage[b.kode_bahan] || 0) > 0)
-            .map(b => {
-                const used = parseFloat((ingredientUsage[b.kode_bahan] || 0).toFixed(4));
-                const sisa = parseFloat((parseFloat(b.stok_aktual || 0) - used).toFixed(4));
-                return {
-                    id: b.id,
-                    kode_bahan: b.kode_bahan,
-                    nama_bahan: b.nama_bahan,
-                    satuan: b.satuan,
-                    stok_awal: parseFloat(b.stok_aktual || 0),
-                    safety_stock: parseFloat(b.safety_stock || 0),
-                    jumlah_terpakai: used,
-                    sisa_stok: sisa,
-                    breakdown: breakdown[b.kode_bahan] || []
-                };
+            // Hitung menu yang terpetakan ke BOM vs tidak terpetakan
+            const allKeys = Object.keys(menuSalesMap);
+            let mappedMenuCount = 0;
+            let unmappedMenuCount = 0;
+            allKeys.forEach(code => {
+                const item = menuSalesMap[code];
+                if (GindacoDB.resolveItemToBOM(code, item ? item.name : '')) {
+                    mappedMenuCount++;
+                } else {
+                    unmappedMenuCount++;
+                }
             });
 
-        // Sort: worst first (negative → below safety → ok)
-        previewRows.sort((a, b) => {
-            const rankA = a.sisa_stok < 0 ? 0 : a.sisa_stok < a.safety_stock ? 1 : 2;
-            const rankB = b.sisa_stok < 0 ? 0 : b.sisa_stok < b.safety_stock ? 1 : 2;
-            return rankA - rankB;
-        });
+            // Explode ke bahan baku dengan breakdown transparan
+            const { ingredientUsage, breakdown } = GindacoDB.explodeMenuSalesWithBreakdown(menuSalesMap);
 
-        // Update info bar
-        const defisitCount = previewRows.filter(r => r.sisa_stok < 0).length;
-        const warnCount    = previewRows.filter(r => r.sisa_stok >= 0 && r.sisa_stok < r.safety_stock).length;
+            const allBahan = GindacoDB.getBahanBaku();
+            previewRows = allBahan
+                .filter(b => (ingredientUsage[b.kode_bahan] || 0) > 0)
+                .map(b => {
+                    const used = parseFloat((ingredientUsage[b.kode_bahan] || 0).toFixed(4));
+                    const sisa = parseFloat((parseFloat(b.stok_aktual || 0) - used).toFixed(4));
+                    return {
+                        id: b.id,
+                        kode_bahan: b.kode_bahan,
+                        nama_bahan: b.nama_bahan,
+                        satuan: b.satuan,
+                        stok_awal: parseFloat(b.stok_aktual || 0),
+                        safety_stock: parseFloat(b.safety_stock || 0),
+                        jumlah_terpakai: used,
+                        sisa_stok: sisa,
+                        breakdown: breakdown[b.kode_bahan] || []
+                    };
+                });
 
-        document.getElementById('infoTotalRows').textContent      = totalRawRows;
-        document.getElementById('infoMenuItems').textContent      = mappedCount;
-        document.getElementById('infoUnmapped').textContent       = '—';
-        document.getElementById('infoBahanTerdampak').textContent = previewRows.length;
-        document.getElementById('parseInfoBar').classList.remove('d-none');
+            // Sort: defisit dulu -> di bawah safety -> aman
+            previewRows.sort((a, b) => {
+                const rankA = a.sisa_stok < 0 ? 0 : a.sisa_stok < a.safety_stock ? 1 : 2;
+                const rankB = b.sisa_stok < 0 ? 0 : b.sisa_stok < b.safety_stock ? 1 : 2;
+                return rankA - rankB;
+            });
 
-        // Badge
-        const badge = document.getElementById('badgeTotalDefisit');
-        badge.classList.remove('d-none', 'status-ok', 'status-warn', 'status-err');
-        if (defisitCount > 0) {
-            badge.className = 'status-chip status-err';
-            badge.innerHTML = `<i class="fas fa-circle-xmark"></i> ${defisitCount} Bahan Defisit`;
-        } else if (warnCount > 0) {
-            badge.className = 'status-chip status-warn';
-            badge.innerHTML = `<i class="fas fa-triangle-exclamation"></i> ${warnCount} Di Bawah Safety`;
-        } else {
-            badge.className = 'status-chip status-ok';
-            badge.innerHTML = `<i class="fas fa-circle-check"></i> Stok Aman`;
+            const defisitCount = previewRows.filter(r => r.sisa_stok < 0).length;
+            const warnCount    = previewRows.filter(r => r.sisa_stok >= 0 && r.sisa_stok < r.safety_stock).length;
+
+            document.getElementById('infoTotalRows').textContent      = totalRawRows.toLocaleString('id-ID');
+            document.getElementById('infoMenuItems').textContent      = mappedMenuCount.toLocaleString('id-ID');
+            document.getElementById('infoUnmapped').textContent       = unmappedMenuCount.toLocaleString('id-ID');
+            document.getElementById('infoBahanTerdampak').textContent = previewRows.length.toLocaleString('id-ID');
+            document.getElementById('parseInfoBar').classList.remove('d-none');
+
+            // Badge status stok
+            const badge = document.getElementById('badgeTotalDefisit');
+            badge.classList.remove('d-none', 'status-ok', 'status-warn', 'status-err');
+            if (defisitCount > 0) {
+                badge.className = 'status-chip status-err';
+                badge.innerHTML = `<i class="fas fa-circle-xmark"></i> ${defisitCount} Bahan Defisit`;
+            } else if (warnCount > 0) {
+                badge.className = 'status-chip status-warn';
+                badge.innerHTML = `<i class="fas fa-triangle-exclamation"></i> ${warnCount} Di Bawah Safety`;
+            } else {
+                badge.className = 'status-chip status-ok';
+                badge.innerHTML = `<i class="fas fa-circle-check"></i> Stok Aman`;
+            }
+
+            renderPreviewStats(defisitCount, warnCount, previewRows.length);
+            renderPreviewTable();
+
+            const btnKonfirmasi = document.getElementById('btnKonfirmasi');
+            if (previewRows.length === 0) {
+                btnKonfirmasi.disabled = true;
+                showImportAlert(
+                    `File <strong>${escHtml(csvFilename)}</strong> berhasil dibaca (${totalRawRows} baris transaksi), namun <strong>tidak ada kode artikel yang cocok dengan resep BOM atau Data Bahan</strong> (${unmappedMenuCount} artikel tidak terpetakan). Silakan periksa pemetaan kode menu di halaman <a href="bom_manager.html" class="alert-link">Cek &amp; Edit BOM</a>.`,
+                    'warning'
+                );
+            } else {
+                btnKonfirmasi.disabled = false;
+                if (!silent) {
+                    showImportAlert(
+                        `File <strong>${escHtml(csvFilename)}</strong> valid: terdeteksi <strong>${totalRawRows.toLocaleString('id-ID')}</strong> baris penjualan aktif, <strong>${mappedMenuCount}</strong> menu terpetakan ke BOM, dan <strong>${previewRows.length}</strong> bahan baku siap dipotong. Silakan tinjau tabel preview di bawah lalu klik <strong>Konfirmasi &amp; Kurangi Stok</strong>.`,
+                        'info'
+                    );
+                    showToast(`Analisis selesai: ${previewRows.length} bahan terdampak.`, 'success');
+                }
+            }
+
+            document.getElementById('previewSection').classList.remove('d-none');
+            if (!silent) {
+                document.getElementById('previewSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        } catch (e) {
+            previewRows = [];
+            pendingMenuSalesMap = {};
+            pendingMenuSalesArray = [];
+            pendingTotalRawRows = 0;
+            document.getElementById('previewSection').classList.add('d-none');
+            document.getElementById('parseInfoBar').classList.add('d-none');
+            updateUploadZoneUI('error', `Gagal Memproses ${csvFilename || 'File CSV'}`, e.message);
+            showImportAlert(`<strong>Validasi File CSV Gagal:</strong> ${escHtml(e.message)}`, 'danger');
+            showToast('Gagal memproses CSV: ' + e.message, 'danger');
+        } finally {
+            isParsingCSV = false;
+            btnParse.disabled = !csvRawText.trim();
+            btnParse.innerHTML = origBtnHtml;
         }
-
-        // Stats
-        renderPreviewStats(defisitCount, warnCount, previewRows.length);
-
-        // Render table
-        renderPreviewTable();
-
-        // Show section
-        document.getElementById('previewSection').classList.remove('d-none');
-        document.getElementById('previewSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 
     function renderPreviewStats(defisitCount, warnCount, total) {
@@ -693,70 +911,110 @@
     }
 
     function cancelPreview() {
+        if (isProcessingImport) return;
         previewRows = [];
         pendingMenuSalesMap = {};
+        pendingMenuSalesArray = [];
+        pendingTotalRawRows = 0;
         document.getElementById('previewSection').classList.add('d-none');
+        clearImportAlert();
     }
 
     // ── Confirm & Execute Deduction ─────────────────────────────────
     async function confirmDeduction() {
+        GindacoDB.assertManager('Konfirmasi Impor Penjualan & Pemotongan Stok');
+        // Cegah proses impor ganda akibat klik berulang
+        if (isProcessingImport) return;
+
         if (!previewRows.length) {
+            showImportAlert('Tidak ada data pemotongan bahan baku pada preview untuk dikonfirmasi.', 'warning');
             showToast('Tidak ada data preview untuk dikonfirmasi.', 'warning');
             return;
         }
 
         const defisitCount = previewRows.filter(r => r.sisa_stok < 0).length;
         const confirmMsg = defisitCount > 0
-            ? `Perhatian: ${defisitCount} bahan akan memiliki stok MINUS setelah potongan ini.\n\nApakah Anda yakin ingin melanjutkan?`
+            ? `Perhatian: ${defisitCount} bahan akan memiliki stok MINUS setelah potongan ini.\n\nApakah Anda yakin ingin melanjutkan proses impor?`
             : `Konfirmasi pengurangan stok untuk ${previewRows.length} bahan baku dari data penjualan ini.\n\nLanjutkan?`;
 
         if (!confirm(confirmMsg)) return;
 
-        // Execute deduction (updates Supabase materials & cache)
-        const deductions = previewRows.map(r => ({
-            id: r.id,
-            kode_bahan: r.kode_bahan,
-            nama_bahan: r.nama_bahan,
-            satuan: r.satuan,
-            jumlah_terpakai: r.jumlah_terpakai
-        }));
+        const btnKonfirmasi = document.getElementById('btnKonfirmasi');
+        const btnBatal = document.getElementById('btnBatalPreview');
+        const btnParse = document.getElementById('btnParseCSV');
+        const btnSample = document.getElementById('btnLoadSample');
+        const origKonfirmasiHtml = btnKonfirmasi.innerHTML;
 
-        GindacoDB.executeStockDeduction(deductions);
+        isProcessingImport = true;
+        btnKonfirmasi.disabled = true;
+        btnKonfirmasi.innerHTML = '<span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>Memproses Impor &amp; Menyimpan ke Database...';
+        if (btnBatal) btnBatal.disabled = true;
+        if (btnParse) btnParse.disabled = true;
+        if (btnSample) btnSample.disabled = true;
 
-        // Save to Supabase sales_imports
-        const batch = await GindacoDB.saveSalesImportBatch({
-            filename: csvFilename || document.getElementById('inputFilename').value || 'unknown.csv',
-            periode: document.getElementById('inputPeriode').value.trim() || 'Tidak ada label',
-            deductions: deductions
-        });
+        try {
+            const filenameVal = csvFilename || document.getElementById('inputFilename').value || 'pos_sales.csv';
+            const periodeVal = document.getElementById('inputPeriode').value.trim() || filenameVal.replace(/\.csv$/i, '');
 
-        showToast(`Stok berhasil dipotong & disinkronkan ke Cloud! Batch ${batch.id} disimpan.`, 'success');
+            const deductions = previewRows.map(r => ({
+                id: r.id,
+                kode_bahan: r.kode_bahan,
+                nama_bahan: r.nama_bahan,
+                satuan: r.satuan,
+                jumlah_terpakai: r.jumlah_terpakai
+            }));
 
-        // Reset UI
-        previewRows = [];
-        pendingMenuSalesMap = {};
-        csvRawText = '';
-        document.getElementById('previewSection').classList.add('d-none');
-        document.getElementById('parseInfoBar').classList.add('d-none');
-        document.getElementById('inputFilename').value = '';
-        document.getElementById('inputPeriode').value = '';
-        document.getElementById('btnParseCSV').disabled = true;
+            // 1. Jalankan pemotongan stok ke database (Supabase Cloud + Local Cache + SPK Sync)
+            const deductRes = await GindacoDB.executeStockDeduction(deductions);
 
-        // Reset upload zone
-        const zone = document.getElementById('uploadZone');
-        zone.innerHTML = `
-            <div class="upload-icon"><i class="fas fa-file-csv"></i></div>
-            <div class="fw-semibold text-slate-700 mb-1">Klik atau seret file CSV ke sini</div>
-            <div class="text-muted small">Format: .csv dari POS Gindaco &bull; Maks 5 MB</div>
-            <input type="file" id="csvFileInput" accept=".csv" class="d-none">
-        `;
-        zone.onclick = () => document.getElementById('csvFileInput').click();
-        document.getElementById('csvFileInput').addEventListener('change', e => {
-            const f = e.target.files[0];
-            if (f) handleFileSelected(f);
-        });
+            // 2. Simpan riwayat impor, catatan historis pemakaian, dan dataset POS
+            const batch = await GindacoDB.saveSalesImportBatch({
+                filename: filenameVal,
+                periode: periodeVal,
+                deductions: deductions,
+                menu_sales: pendingMenuSalesArray,
+                raw_row_count: pendingTotalRawRows
+            });
 
-        renderHistory();
+            const syncNote = (deductRes.cloudError || batch.cloudError)
+                ? `Data telah tersimpan di database lokal (Catatan sinkronisasi cloud: ${escHtml(deductRes.cloudError || batch.cloudError)}).`
+                : 'Seluruh perubahan stok, data historis, dataset forecast, dan riwayat impor telah tersinkronisasi ke database.';
+
+            showImportAlert(
+                `<strong>Impor Penjualan Berhasil!</strong> Batch <code class="fw-bold">${escHtml(batch.id)}</code> (${escHtml(filenameVal)} — <em>${escHtml(periodeVal)}</em>) selesai memotong stok <strong>${deductions.length} bahan baku</strong>. ${syncNote}`,
+                'success'
+            );
+            showToast(`Impor berhasil! Batch ${batch.id} (${deductions.length} bahan diperbarui).`, 'success');
+
+            // Reset state & UI setelah sukses
+            previewRows = [];
+            pendingMenuSalesMap = {};
+            pendingMenuSalesArray = [];
+            pendingTotalRawRows = 0;
+            csvRawText = '';
+            csvFilename = '';
+
+            document.getElementById('previewSection').classList.add('d-none');
+            document.getElementById('parseInfoBar').classList.add('d-none');
+            document.getElementById('inputFilename').value = '';
+            document.getElementById('inputPeriode').value = '';
+            document.getElementById('csvFileInput').value = '';
+            updateUploadZoneUI('idle');
+
+            renderHistory();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        } catch (err) {
+            const errReason = err && err.message ? err.message : String(err);
+            showImportAlert(`<strong>Impor Penjualan Gagal:</strong> ${escHtml(errReason)}`, 'danger');
+            showToast('Impor gagal: ' + errReason, 'danger');
+        } finally {
+            isProcessingImport = false;
+            btnKonfirmasi.innerHTML = origKonfirmasiHtml;
+            btnKonfirmasi.disabled = previewRows.length === 0;
+            if (btnBatal) btnBatal.disabled = false;
+            if (btnParse) btnParse.disabled = !csvRawText.trim();
+            if (btnSample) btnSample.disabled = false;
+        }
     }
 
     // ── History Table ───────────────────────────────────────────────
@@ -802,21 +1060,42 @@
     let pendingRollbackId = null;
 
     function openRollback(batchId) {
+        GindacoDB.assertManager('Rollback Impor Penjualan');
+        if (isRollingBack || isProcessingImport) return;
         pendingRollbackId = batchId;
         document.getElementById('rollbackBatchId').textContent = batchId;
-        const modal = new bootstrap.Modal(document.getElementById('modalRollback'));
+        const modalEl = document.getElementById('modalRollback');
+        const modal = bootstrap.Modal.getOrCreateInstance(modalEl);
         modal.show();
 
-        document.getElementById('btnRollbackConfirm').onclick = async () => {
-            const ok = await GindacoDB.rollbackSalesImportBatch(batchId);
-            modal.hide();
-            if (ok) {
-                showToast(`Rollback ${batchId} berhasil. Stok bahan dikembalikan di Cloud Database.`, 'success');
-                renderHistory();
-            } else {
-                showToast('Gagal rollback — batch tidak ditemukan.', 'danger');
+        const btnConfirm = document.getElementById('btnRollbackConfirm');
+        btnConfirm.onclick = async () => {
+            if (isRollingBack) return;
+            isRollingBack = true;
+            const origHtml = btnConfirm.innerHTML;
+            btnConfirm.disabled = true;
+            btnConfirm.innerHTML = '<span class="spinner-border spinner-border-sm me-1"></span> Memulihkan Stok...';
+
+            try {
+                const ok = await GindacoDB.rollbackSalesImportBatch(batchId);
+                modal.hide();
+                if (ok) {
+                    showImportAlert(`Rollback batch <code class="fw-bold">${escHtml(batchId)}</code> berhasil. Seluruh stok bahan yang terpotong telah dikembalikan.`, 'success');
+                    showToast(`Rollback ${batchId} berhasil. Stok bahan dikembalikan.`, 'success');
+                    renderHistory();
+                } else {
+                    showImportAlert(`Gagal melakukan rollback: batch <code>${escHtml(batchId)}</code> tidak ditemukan.`, 'danger');
+                    showToast('Gagal rollback — batch tidak ditemukan.', 'danger');
+                }
+            } catch (err) {
+                showImportAlert(`Terjadi kesalahan saat rollback: ${escHtml(err.message || String(err))}`, 'danger');
+                showToast('Error saat rollback: ' + (err.message || err), 'danger');
+            } finally {
+                isRollingBack = false;
+                pendingRollbackId = null;
+                btnConfirm.disabled = false;
+                btnConfirm.innerHTML = origHtml;
             }
-            pendingRollbackId = null;
         };
     }
 

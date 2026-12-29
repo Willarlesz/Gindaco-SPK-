@@ -1,7 +1,7 @@
 /**
  * assets/js/components.js
  * Modular UI Components for Gindaco SPK Static Web Application
- * Renders consistent Navbar, Print Header, Print Footer, and User Badge
+ * Renders consistent Navbar (with strict RBAC Manager vs Staff), Print Header, Print Footer, and User Badge
  */
 
 (function(window) {
@@ -26,24 +26,37 @@
     }
 
     const Components = {
-        // Render Navbar Utama
+        // Render Navbar Utama dengan penegakan Role-Based Access Control (BUG-01)
         renderNavbar: function(activePage = 'dashboard') {
+            if (window.GindacoDB) {
+                if (!window.GindacoDB.requireAuth()) return;
+                // Staff hanya diizinkan mengakses halaman Weekly Forecasting
+                if (activePage !== 'weekly_forecast' && !window.GindacoDB.requireManager()) {
+                    return;
+                }
+            }
+
             const container = document.getElementById('navbar-container');
             if (!container) return;
 
-            const currentUser = (window.GindacoDB && window.GindacoDB.getCurrentUser()) || { nama: 'Petugas Gindaco', level: 'staff', outlet: 'Mall Artha Gading' };
+            const currentUser = (window.GindacoDB && window.GindacoDB.getCurrentUser()) || null;
+            if (!currentUser) return;
+
             const isManager = currentUser.level === 'manager';
 
-            const navItems = [
-                { id: 'dashboard', href: 'index.html', icon: 'fa-chart-pie', label: 'Dashboard' },
-                { id: 'weekly_forecast', href: 'weekly_forecast.html', icon: 'fa-calendar-week', label: 'Weekly Forecast' },
-                { id: 'impor_penjualan', href: 'impor_penjualan.html', icon: 'fa-file-import', label: 'Impor Penjualan' },
-                { id: 'bom_manager', href: 'bom_manager.html', icon: 'fa-receipt', label: 'Cek & Edit BOM' },
-                { id: 'rekomendasi', href: 'rekomendasi.html', icon: 'fa-clipboard-check', label: 'Rekomendasi SPK' },
-                { id: 'bahan', href: 'bahan.html', icon: 'fa-boxes-stacked', label: 'Data Bahan' },
-                { id: 'historis', href: 'historis.html', icon: 'fa-clock-rotate-left', label: 'Data Historis' },
-                { id: 'laporan', href: 'laporan.html', icon: 'fa-file-invoice', label: 'Laporan SPK' }
+            const allNavItems = [
+                { id: 'dashboard', href: 'index.html', icon: 'fa-chart-pie', label: 'Dashboard', managerOnly: true },
+                { id: 'weekly_forecast', href: 'weekly_forecast.html', icon: 'fa-calendar-week', label: 'Weekly Forecast', managerOnly: false },
+                { id: 'impor_penjualan', href: 'impor_penjualan.html', icon: 'fa-file-import', label: 'Impor Penjualan', managerOnly: true },
+                { id: 'bom_manager', href: 'bom_manager.html', icon: 'fa-receipt', label: 'Cek & Edit BOM', managerOnly: true },
+                { id: 'rekomendasi', href: 'rekomendasi.html', icon: 'fa-clipboard-check', label: 'Rekomendasi SPK', managerOnly: true },
+                { id: 'bahan', href: 'bahan.html', icon: 'fa-boxes-stacked', label: 'Data Bahan', managerOnly: true },
+                { id: 'historis', href: 'historis.html', icon: 'fa-clock-rotate-left', label: 'Data Historis', managerOnly: true },
+                { id: 'laporan', href: 'laporan.html', icon: 'fa-file-invoice', label: 'Laporan SPK', managerOnly: true }
             ];
+
+            const navItems = isManager ? allNavItems : allNavItems.filter(item => !item.managerOnly);
+            const brandHref = isManager ? 'index.html' : 'weekly_forecast.html';
 
             let navLinksHtml = navItems.map(item => {
                 const isActive = activePage === item.id ? 'active' : '';
@@ -52,7 +65,7 @@
                     : '';
                 return `
                     <li class="nav-item">
-                        <a class="nav-link-custom ${isActive}" href="${item.href}">
+                        <a class="nav-link-custom text-decoration-none ${isActive}" href="${item.href}">
                             <i class="fas ${item.icon}"></i>
                             <span>${item.label}</span>
                             ${badgeHtml}
@@ -61,10 +74,20 @@
                 `;
             }).join('');
 
+            const resetMenuItemHtml = isManager ? `
+                <li>
+                    <a class="dropdown-item py-2 text-slate-600 d-flex align-items-center gap-2" href="javascript:void(0)" onclick="Components.resetDemoData()">
+                        <i class="fas fa-rotate-left text-warning"></i>
+                        <span>Reset Database ke Awal</span>
+                    </a>
+                </li>
+                <li><hr class="dropdown-divider my-1"></li>
+            ` : '';
+
             container.innerHTML = `
                 <nav class="navbar navbar-expand-xl navbar-gindaco sticky-top no-print d-print-none">
                     <div class="container-fluid px-lg-4">
-                        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                        <a class="navbar-brand text-decoration-none d-flex align-items-center gap-2" href="${brandHref}">
                             <img src="assets/img/gindaco_logo.webp" alt="Gindaco Logo" class="brand-logo-img">
                             <div class="d-flex flex-column">
                                 <span class="brand-text-main">GINDACO SPK</span>
@@ -104,13 +127,7 @@
                                                 </div>
                                             </div>
                                         </li>
-                                        <li>
-                                            <a class="dropdown-item py-2 text-slate-600 d-flex align-items-center gap-2" href="javascript:void(0)" onclick="Components.resetDemoData()">
-                                                <i class="fas fa-rotate-left text-warning"></i>
-                                                <span>Reset Database ke Awal</span>
-                                            </a>
-                                        </li>
-                                        <li><hr class="dropdown-divider my-1"></li>
+                                        ${resetMenuItemHtml}
                                         <li>
                                             <a class="dropdown-item py-2 text-danger fw-semibold d-flex align-items-center gap-2" href="javascript:void(0)" onclick="Components.logout()">
                                                 <i class="fas fa-right-from-bracket"></i>
@@ -219,19 +236,29 @@
             window.location.replace('login.html');
         },
 
-        // Reset demo data
+        // Reset demo data (Manager-Only RBAC)
         resetDemoData: function() {
-            if (confirm('Apakah Anda yakin ingin mereset seluruh database lokal ke kondisi awal master Gindaco? Data manual akan dikembalikan ke default.')) {
-                if (window.GindacoDB) {
-                    window.GindacoDB.init(true);
-                    alert('Database lokal berhasil direset!');
-                    window.location.reload();
-                }
+            if (!window.GindacoDB || !window.GindacoDB.isManager()) {
+                alert('Akses Ditolak (403): Fitur Reset Database hanya diizinkan untuk Store Manager.');
+                throw new Error('Akses Ditolak (403): Fitur Reset Database hanya diizinkan untuk Store Manager.');
+            }
+            if (confirm('Apakah Anda yakin ingin mereset database cabang aktif ke kondisi awal master Gindaco?')) {
+                window.GindacoDB.init(true);
+                alert('Database cabang aktif berhasil direset!');
+                window.location.reload();
             }
         }
     };
 
-    window.Components = Components;
+    Object.freeze(Components);
+    try {
+        Object.defineProperty(window, 'Components', {
+            value: Components,
+            writable: false,
+            configurable: false
+        });
+    } catch (_) {
+        window.Components = Components;
+    }
 
 })(window);
-

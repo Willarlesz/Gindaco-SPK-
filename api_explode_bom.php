@@ -25,8 +25,13 @@ if (!$input) {
 
 if (session_status() === PHP_SESSION_NONE) session_start();
 
-// Handle quick state save from rekomendasi.php
+// Handle quick state save from rekomendasi.php (Manager-Only RBAC)
 if (isset($input['action']) && $input['action'] === 'save_spk_state') {
+    if (!is_manager()) {
+        http_response_code(403);
+        echo json_encode(['success' => false, 'message' => 'Akses Ditolak (403): Penyimpanan state SPK hanya diizinkan untuk Store Manager.']);
+        exit();
+    }
     if (isset($input['materials']) && is_array($input['materials'])) {
         $_SESSION['spk_weekly_materials'] = $input['materials'];
     }

@@ -54,16 +54,16 @@
         
             </div>
             <div class="d-flex flex-wrap gap-2">
-                <button type="button" onclick="openModalImportWeekly()" class="btn btn-danger fw-semibold">
+                <button type="button" id="btnHeaderImportWeekly" onclick="openModalImportWeekly()" class="btn btn-danger fw-semibold manager-only-control">
                     <i class="fas fa-file-arrow-up me-1"></i> Import CSV Penjualan
                 </button>
-                <a href="#kelola-database" class="btn btn-outline-primary fw-semibold">
+                <a href="#kelola-database" id="btnHeaderKelolaDB" class="btn btn-outline-primary fw-semibold manager-only-control">
                     <i class="fas fa-database me-1"></i> Kelola Database POS
                 </a>
                 <button onclick="window.print()" class="btn btn-soft">
                     <i class="fas fa-print me-1"></i> Cetak Laporan
                 </button>
-                <a href="rekomendasi.html" class="btn btn-gindaco fw-bold">
+                <a href="rekomendasi.html" id="btnHeaderRekomendasi" class="btn btn-gindaco fw-bold manager-only-control">
                     <i class="fas fa-clipboard-check me-1"></i> Rekomendasi SPK Bahan &rarr;
                 </a>
             </div>
@@ -146,15 +146,16 @@
                                 <span class="badge bg-danger font-monospace fs-6" id="alphaBadge">&alpha; = 0.30</span>
                             </label>
                             <div class="d-flex align-items-center gap-3">
-                                <input type="range" class="form-range" id="alphaRange" min="0.1" max="0.9" step="0.05" value="0.3" oninput="onAlphaChange(this.value)">
-                                <input type="number" step="0.01" min="0.1" max="0.9" class="form-control text-center fw-bold font-monospace" style="width: 100px;" id="alphaInput" value="0.30" oninput="onAlphaChange(this.value)">
+                                <input type="range" class="form-range" id="alphaRange" min="0.1" max="0.9" step="0.05" value="0.3" oninput="onAlphaChange(this.value, 'range')">
+                                <input type="number" step="0.01" min="0.1" max="0.9" class="form-control text-center fw-bold font-monospace" style="width: 110px;" id="alphaInput" value="0.30" oninput="onAlphaInputEvent(this)" onblur="onAlphaBlurEvent(this)" aria-describedby="alphaValidationFeedback">
                             </div>
+                            <div id="alphaValidationFeedback" class="invalid-feedback d-none mt-2 fw-semibold" style="font-size: 0.8rem;"></div>
                             <div class="d-flex flex-wrap gap-2 mt-2">
                                 <span class="text-muted small align-self-center me-1">Preset:</span>
-                                <button type="button" class="btn btn-xs btn-soft rounded-pill" onclick="onAlphaChange(0.2)">&alpha; = 0.2 (Halus)</button>
-                                <button type="button" class="btn btn-xs btn-outline-danger rounded-pill fw-bold" onclick="onAlphaChange(0.3)">&alpha; = 0.3 (Standar Gindaco)</button>
-                                <button type="button" class="btn btn-xs btn-soft rounded-pill" onclick="onAlphaChange(0.5)">&alpha; = 0.5 (Seimbang)</button>
-                                <button type="button" class="btn btn-xs btn-soft rounded-pill" onclick="onAlphaChange(0.7)">&alpha; = 0.7 (Responsif)</button>
+                                <button type="button" class="btn btn-xs btn-soft rounded-pill" onclick="onAlphaChange(0.2, 'preset')">&alpha; = 0.2 (Halus)</button>
+                                <button type="button" class="btn btn-xs btn-outline-danger rounded-pill fw-bold" onclick="onAlphaChange(0.3, 'preset')">&alpha; = 0.3 (Standar Gindaco)</button>
+                                <button type="button" class="btn btn-xs btn-soft rounded-pill" onclick="onAlphaChange(0.5, 'preset')">&alpha; = 0.5 (Seimbang)</button>
+                                <button type="button" class="btn btn-xs btn-soft rounded-pill" onclick="onAlphaChange(0.7, 'preset')">&alpha; = 0.7 (Responsif)</button>
                             </div>
                         </div>
 
@@ -287,7 +288,7 @@
                         <i class="fas fa-database text-danger me-2"></i>Kelola Database Penjualan POS (File Tracking &amp; Editor)
                     </h5>
                 </div>
-                <div class="d-flex align-items-center gap-2">
+                <div class="d-flex align-items-center gap-2 manager-only-control" id="kelolaDbHeaderActions">
                     <button type="button" class="btn btn-sm btn-gindaco fw-semibold" onclick="openModalImportWeekly()">
                         <i class="fas fa-file-arrow-up me-1"></i> Import CSV Baru
                     </button>
@@ -499,16 +500,42 @@
     <script>
     let appForecastData = []; // [{ code, name, w1, w2, sysForecast, manualOverride }]
     let currentAlpha = 0.3;
+    let isAlphaInputValid = true;
     let file1ParsedData = null; // { data: { [code]: { code, name, qty } }, datasetId: null, label: '' }
     let file2ParsedData = null;
     let stagedImportData = null;
     let currentEditingPeriode = null;
     let currentEditingItems = [];
 
+    function applyRolePermissionsUI() {
+        const isManager = GindacoDB.isManager();
+        document.querySelectorAll('.manager-only-control').forEach(el => {
+            if (isManager) {
+                el.classList.remove('d-none');
+            } else {
+                el.classList.add('d-none');
+            }
+        });
+    }
+
     document.addEventListener("DOMContentLoaded", async function() {
+        if (!GindacoDB.requireAuth()) return;
+
         Components.renderNavbar('weekly_forecast');
         Components.renderPrintHeader('print-header-container', 'Laporan Peramalan Penjualan Mingguan (Weekly Sales Forecasting)', 'Metode Single Exponential Smoothing &bull; Outlet: ' + (GindacoDB.getCurrentUser()?.outlet || 'Gindaco Indonesia') + ' &bull; ' + new Date().toLocaleDateString('id-ID'));
         Components.renderPrintFooter('print-footer-container');
+
+        applyRolePermissionsUI();
+
+        // Tampilkan pesan penolakan akses (403) jika Staff mencoba membuka halaman khusus Store Manager via URL langsung
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('denied') === '1') {
+            showAppAlert('<strong>Akses Ditolak (403):</strong> Halaman atau fitur pengelolaan tersebut hanya diizinkan untuk <strong>Store Manager</strong>. Akun <strong>Staff</strong> hanya memiliki akses ke fitur Weekly Forecasting.', 'danger');
+            if (window.history && typeof window.history.replaceState === 'function') {
+                const cleanUrl = window.location.pathname + (window.location.hash || '');
+                window.history.replaceState({}, document.title, cleanUrl);
+            }
+        }
 
         // Initial render from local cache
         renderWeeklyDatasetsTable();
@@ -680,11 +707,70 @@
         }
     }
 
-    function onAlphaChange(val) {
-        currentAlpha = parseFloat(val);
-        document.getElementById('alphaRange').value = currentAlpha;
-        document.getElementById('alphaInput').value = currentAlpha.toFixed(2);
-        document.getElementById('alphaBadge').innerText = 'α = ' + currentAlpha.toFixed(2);
+    function setAlphaVisualValidity(isValid, message) {
+        const inputEl = document.getElementById('alphaInput');
+        const feedbackEl = document.getElementById('alphaValidationFeedback');
+        const badgeEl = document.getElementById('alphaBadge');
+        isAlphaInputValid = !!isValid;
+
+        if (inputEl) {
+            if (isValid) {
+                inputEl.classList.remove('is-invalid');
+            } else {
+                inputEl.classList.add('is-invalid');
+            }
+        }
+        if (feedbackEl) {
+            if (isValid) {
+                feedbackEl.textContent = '';
+                feedbackEl.classList.add('d-none');
+                feedbackEl.classList.remove('d-block');
+            } else {
+                feedbackEl.innerHTML = `<i class="fas fa-triangle-exclamation me-1"></i>${message} (Nilai aktif tetap <strong>&alpha; = ${currentAlpha.toFixed(2)}</strong>)`;
+                feedbackEl.classList.remove('d-none');
+                feedbackEl.classList.add('d-block');
+            }
+        }
+        if (badgeEl) {
+            badgeEl.innerText = 'α = ' + currentAlpha.toFixed(2);
+        }
+    }
+
+    function onAlphaInputEvent(inputEl) {
+        if (inputEl && inputEl.validity && inputEl.validity.badInput) {
+            setAlphaVisualValidity(false, 'Nilai Alpha harus berupa angka desimal yang valid pada rentang 0.10 sampai 0.90.');
+            return { valid: false, activeAlpha: currentAlpha };
+        }
+        return onAlphaChange(inputEl ? inputEl.value : '', 'input');
+    }
+
+    function onAlphaBlurEvent(inputEl) {
+        if (!inputEl) return;
+        if (isAlphaInputValid) {
+            inputEl.value = currentAlpha.toFixed(2);
+        }
+    }
+
+    function onAlphaChange(val, source = 'programmatic') {
+        const check = GindacoDB.parseAndValidateAlpha(val);
+        const inputEl = document.getElementById('alphaInput');
+        const rangeEl = document.getElementById('alphaRange');
+
+        if (!check.valid) {
+            // BUG-03: Tolak input tidak valid, jangan ubah currentAlpha, jangan jalankan kalkulasi, jangan simpan ke DB!
+            if (source === 'programmatic' && inputEl) {
+                inputEl.value = (val === null || val === undefined) ? '' : String(val);
+            }
+            setAlphaVisualValidity(false, check.message);
+            return { valid: false, activeAlpha: currentAlpha, message: check.message };
+        }
+
+        currentAlpha = parseFloat(check.value.toFixed(2));
+        if (rangeEl) rangeEl.value = currentAlpha;
+        if (inputEl && source !== 'input') {
+            inputEl.value = currentAlpha.toFixed(2);
+        }
+        setAlphaVisualValidity(true, '');
 
         if (appForecastData.length > 0) {
             recalculateForecasts();
@@ -693,6 +779,7 @@
                 syncSalesToSPKMaterials(file1ParsedData.data, file2ParsedData.data);
             }
         }
+        return { valid: true, activeAlpha: currentAlpha };
     }
 
     function showAppAlert(message, type = 'danger') {
@@ -810,6 +897,20 @@
     function processAndMergeDatasets() {
         if (!file1ParsedData || !file2ParsedData) return;
 
+        // BUG-03: Blokir kalkulasi jika input Alpha sedang tidak valid
+        const alphaInputEl = document.getElementById('alphaInput');
+        if (alphaInputEl) {
+            if ((alphaInputEl.validity && alphaInputEl.validity.badInput) || !isAlphaInputValid || !GindacoDB.isValidAlpha(alphaInputEl.value)) {
+                const check = GindacoDB.parseAndValidateAlpha(alphaInputEl.value);
+                setAlphaVisualValidity(false, check.message || 'Nilai Alpha harus berada pada rentang 0.10 sampai 0.90.');
+                showAppAlert(`<strong>Parameter Alpha Tidak Valid:</strong> ${check.message || 'Masukkan angka pada rentang 0.10 s.d. 0.90.'} Perhitungan dibatalkan dan nilai valid sebelumnya (<strong>&alpha; = ${currentAlpha.toFixed(2)}</strong>) tetap dipertahankan.`, 'danger');
+                return;
+            }
+        }
+        if (!GindacoDB.isValidAlpha(currentAlpha)) {
+            currentAlpha = 0.3;
+        }
+
         const dataW1 = file1ParsedData.data;
         const dataW2 = file2ParsedData.data;
         const allCodes = Array.from(new Set([...Object.keys(dataW1), ...Object.keys(dataW2)])).sort();
@@ -845,17 +946,31 @@
 
         setTimeout(() => {
             try {
+                if (!GindacoDB.isValidAlpha(currentAlpha)) {
+                    return;
+                }
+                const isManager = GindacoDB.isManager();
                 const spkState = GindacoDB.processWeeklySPK(dataW1, dataW2, currentAlpha, 'days', 1.0);
-                banner.className = 'alert alert-success py-2 px-3 small rounded-3 mb-3 d-flex align-items-center justify-content-between';
-                banner.innerHTML = `
-                    <div>
-                        <i class="fas fa-check-circle text-success me-1"></i>
-                        <strong>Recipe Explosion Berhasil:</strong> Kebutuhan ${spkState.materials.length} Bahan Baku telah diperbarui untuk rekomendasi pesanan SPK Mingguan.
-                    </div>
-                    <a href="rekomendasi.html" class="btn btn-sm btn-gindaco fw-bold px-3 py-1">
-                        <i class="fas fa-clipboard-check me-1"></i> Buka Rekomendasi SPK Bahan Baku &rarr;
-                    </a>
-                `;
+                if (isManager) {
+                    banner.className = 'alert alert-success py-2 px-3 small rounded-3 mb-3 d-flex align-items-center justify-content-between';
+                    banner.innerHTML = `
+                        <div>
+                            <i class="fas fa-check-circle text-success me-1"></i>
+                            <strong>Recipe Explosion Berhasil:</strong> Kebutuhan ${spkState.materials.length} Bahan Baku telah diperbarui untuk rekomendasi pesanan SPK Mingguan.
+                        </div>
+                        <a href="rekomendasi.html" class="btn btn-sm btn-gindaco fw-bold px-3 py-1">
+                            <i class="fas fa-clipboard-check me-1"></i> Buka Rekomendasi SPK Bahan Baku &rarr;
+                        </a>
+                    `;
+                } else {
+                    banner.className = 'alert alert-secondary py-2 px-3 small rounded-3 mb-3 d-flex align-items-center justify-content-between';
+                    banner.innerHTML = `
+                        <div>
+                            <i class="fas fa-shield-halved text-secondary me-1"></i>
+                            <strong>Mode Staff (Weekly Forecasting):</strong> Peramalan penjualan mingguan (${appForecastData.length} item) aktif dalam mode baca-saja tanpa mengubah database SPK.
+                        </div>
+                    `;
+                }
             } catch (e) {
                 console.error(e);
                 banner.className = 'alert alert-danger py-2 px-3 small rounded-3 mb-3';
@@ -1077,12 +1192,14 @@
                             <button type="button" class="btn btn-outline-success" onclick="applySavedDataset(2, '${ds.periode}', true)" title="Terapkan sebagai Minggu Sekarang (W2)">
                                 Set W2
                             </button>
+                            ${GindacoDB.isManager() ? `
                             <button type="button" class="btn btn-outline-secondary" onclick="openModalEditDataset('${ds.periode}')" title="Lihat dan edit kuantitas menu">
                                 <i class="fas fa-pen-to-square"></i>
                             </button>
                             <button type="button" class="btn btn-outline-danger" onclick="confirmDeleteWeeklyDataset('${ds.periode}')" title="Hapus dataset dari sistem">
                                 <i class="fas fa-trash-can"></i>
                             </button>
+                            ` : ''}
                         </div>
                     </td>
                 </tr>
@@ -1093,6 +1210,7 @@
     }
 
     function openModalImportWeekly() {
+        GindacoDB.assertManager('Import Dataset Penjualan POS');
         stagedImportData = null;
         document.getElementById('formImportWeeklyModal').reset();
         document.getElementById('importWeeklyPreviewArea').classList.add('d-none');
@@ -1183,6 +1301,7 @@
     }
 
     function saveImportedWeeklyDataset() {
+        GindacoDB.assertManager('Simpan Dataset Penjualan POS');
         if (!stagedImportData) {
             alert('Silakan pilih atau muat file CSV terlebih dahulu!');
             return;
@@ -1226,6 +1345,7 @@
     // ==============================================================
 
     function openModalEditDataset(periode) {
+        GindacoDB.assertManager('Edit Dataset Penjualan POS');
         const ds = GindacoDB.getMonthlyDataset(periode);
         if (!ds) {
             alert('Dataset untuk ' + periode + ' tidak ditemukan!');
@@ -1341,6 +1461,7 @@
     }
 
     function saveEditedDataset() {
+        GindacoDB.assertManager('Simpan Perubahan Dataset POS');
         if (!currentEditingPeriode) return;
 
         try {
@@ -1376,6 +1497,7 @@
     }
 
     function confirmDeleteWeeklyDataset(periode) {
+        GindacoDB.assertManager('Hapus Dataset Penjualan POS');
         const msg = `Apakah Anda yakin ingin menghapus dataset "${periode}" dari database?`;
         if (confirm(msg)) {
             GindacoDB.deleteMonthlyDataset(periode);
@@ -1402,13 +1524,13 @@
     }
 
     function resetWeeklyDatasetsToDefault() {
-        if (confirm('Kembalikan dataset ke pengaturan baseline demo (Minggu Lalu, Minggu Sekarang, POS 26 Okt 2026)?')) {
-            localStorage.removeItem('gindaco_monthly_datasets');
-            GindacoDB.getMonthlyDatasets(); // auto-reseed
+        GindacoDB.assertManager('Reset Dataset Baseline POS');
+        if (confirm('Kembalikan dataset cabang ini ke pengaturan baseline demo (Minggu Lalu & Minggu Sekarang)?')) {
+            GindacoDB.resetBranchDatasetsToDefault();
             populateSavedDatasetDropdowns();
             initDefaultWeeklyDatasets();
             renderWeeklyDatasetsTable();
-            showAppAlert('Dataset penjualan telah direset ke baseline demo awal.', 'info');
+            showAppAlert('Dataset penjualan cabang ini telah direset ke baseline awal.', 'info');
         }
     }
     </script>

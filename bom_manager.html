@@ -14,11 +14,24 @@
     <!-- Custom CSS -->
     <link rel="stylesheet" href="assets/css/custom.css">
 
-    <!-- Auth Guard -->
+    <!-- Auth & RBAC Guard: Khusus Store Manager -->
     <script>
         (function() {
             var session = localStorage.getItem('gindaco_current_user');
             if (!session || session === 'null' || session === 'undefined') {
+                window.location.replace('login.html');
+                return;
+            }
+            try {
+                var user = JSON.parse(session);
+                if (!user || !user.nik) {
+                    window.location.replace('login.html');
+                    return;
+                }
+                if (String(user.level || '').toLowerCase() !== 'manager') {
+                    window.location.replace('weekly_forecast.html?denied=1');
+                }
+            } catch (e) {
                 window.location.replace('login.html');
             }
         })();
@@ -513,6 +526,7 @@
 
     // ── Save Qty Inline ─────────────────────────────────────────────
     async function handleSaveQty(menuId, kodeBahan) {
+        GindacoDB.assertManager('Edit Takaran Resep BOM');
         const input = document.getElementById(`qty_${menuId}_${kodeBahan}`);
         if (!input) return;
 
@@ -534,6 +548,7 @@
 
     // ── Remove Ingredient ───────────────────────────────────────────
     async function handleRemoveIngredient(menuId, kodeBahan, namaBahan) {
+        GindacoDB.assertManager('Hapus Bahan dari Resep BOM');
         if (!confirm(`Hapus bahan [${kodeBahan}] "${namaBahan}" dari resep menu ini?`)) {
             return;
         }
@@ -572,6 +587,7 @@
     }
 
     async function submitAddIngredient() {
+        GindacoDB.assertManager('Tambah Bahan ke Resep BOM');
         const menuId = document.getElementById('addModalMenuId').value;
         const kodeBahan = document.getElementById('addModalBahanSelect').value;
         const qty = parseFloat(document.getElementById('addModalQty').value);
@@ -607,6 +623,7 @@
     }
 
     async function confirmResetBOM() {
+        GindacoDB.assertManager('Reset Master BOM ke Default');
         showToast('Mereset resep ke Cloud Database...', 'warning');
         const ok = await GindacoDB.resetBOMToDefault();
         if (resetModalInstance) resetModalInstance.hide();
